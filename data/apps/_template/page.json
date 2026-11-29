@@ -1,0 +1,16 @@
+{
+ "bands": [
+  {
+   "id": "main",
+   "title": {"en": "What it does", "ko": "무엇을 하나요"},
+   "lead": {"en": "One plain line.", "ko": "담백한 한 줄."},
+   "img": {"name": "xx-home", "alt": {"en": "Describe the screenshot", "ko": "스크린샷 설명"}, "h": 1253},
+   "items": [
+    {"title": {"en": "Feature", "ko": "기능"}, "text": {"en": "One line about a feature that is live on the App Store.", "ko": "App Store에 나와 있는 기능 한 줄."}}
+   ]
+  }
+ ],
+ "faq": [
+  {"q": {"en": "Question?", "ko": "질문?"}, "a": {"en": "Answer.", "ko": "답."}}
+ ]
+}

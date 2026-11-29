@@ -1,0 +1,46 @@
+<!-- Featured block for the home page (optional per app). Inserted below the app's heading; paths are relative to the site root.
+     Home Screen = real simulator capture (labels and dates removed) + live HTML on top, so the counts follow the visitor's date. -->
+<div class="stage">
+  <figure class="phone-col">
+    <div class="hs" role="img" aria-label="iPhone Home Screen with a large DayCount widget">
+      <img class="hs-bg" src="assets/home/dc-homescreen.webp" width="660" height="1434" alt="" loading="lazy" decoding="async">
+      <div class="hs-widget">
+        <div class="wt green"><img src="assets/home/w-tree.webp" alt=""><b><span lang="en">Christmas</span><span lang="ko">크리스마스</span> ★</b><em data-date="12-25"></em><strong class="js-dday" data-dday="12-25"></strong></div>
+        <div class="wt peach"><img src="assets/home/w-bear.webp" alt=""><b><span lang="en">Since we met</span><span lang="ko">우리 만난 지</span> ★</b><em data-date="2025-10-07"></em><strong class="js-since" data-since="2025-10-07"></strong></div>
+        <div class="wt blue"><img src="assets/home/w-palm.webp" alt=""><b><span lang="en">Trip</span><span lang="ko">여행</span></b><em data-date="2027-01-09"></em><strong class="js-dday" data-dday="2027-01-09"></strong></div>
+        <div class="wt yellow" id="mine"><img src="assets/home/w-pencil.webp" alt=""><b id="mine-name"><span lang="en">Exam</span><span lang="ko">토익 시험</span></b><em id="mine-date" data-date="2027-01-23"></em><strong id="mine-d" class="js-dday" data-dday="2027-01-23"></strong></div>
+      </div>
+      <span class="hs-l" style="left:49.8%;top:29.5%"><span lang="en">DayCount</span><span lang="ko">데이카운트</span></span>
+      <span class="hs-cal-wd js-weekday" style="left:15.5%;top:33.9%"></span>
+      <span class="hs-cal-d js-day" style="left:15.6%;top:36.4%"></span>
+      <span class="hs-l" style="left:15.5%;top:40.9%"><span lang="en">Calendar</span><span lang="ko">캘린더</span></span>
+      <span class="hs-l" style="left:38.3%;top:40.9%"><span lang="en">Photos</span><span lang="ko">사진</span></span>
+      <span class="hs-calw-wd js-weekday" style="left:57.3%;top:34.8%"></span>
+      <span class="hs-calw-d js-day" style="left:57.3%;top:36.7%"></span>
+      <span class="hs-calw-n" style="left:57.3%;top:43.8%"><span lang="en">No events today</span><span lang="ko">오늘 이벤트 없음</span></span>
+      <span class="hs-l" style="left:15.5%;top:52.3%"><span lang="en">Reminders</span><span lang="ko">미리 알림</span></span>
+      <span class="hs-l" style="left:38.5%;top:52.3%">News</span>
+      <span class="hs-l" style="left:72.7%;top:52.3%"><span lang="en">Calendar</span><span lang="ko">캘린더</span></span>
+      <span class="hs-l" style="left:15.5%;top:63.6%"><span lang="en">Maps</span><span lang="ko">지도</span></span>
+      <span class="hs-l" style="left:38.5%;top:63.6%"><span lang="en">Health</span><span lang="ko">건강</span></span>
+      <span class="hs-l" style="left:61.4%;top:63.6%"><span lang="en">Wallet</span><span lang="ko">지갑</span></span>
+      <span class="hs-l" style="left:84.1%;top:63.6%"><span lang="en">Settings</span><span lang="ko">설정</span></span>
+      <span class="hs-l hs-search" style="left:52.6%;top:81.3%"><span lang="en">Search</span><span lang="ko">검색</span></span>
+    </div>
+    <form class="try" onsubmit="return false">
+      <p><span lang="en">Change the last one. It counts from today.</span><span lang="ko">마지막 칸을 바꿔 보세요. 오늘 기준으로 세요.</span></p>
+      <div class="try-row">
+        <input id="try-name" maxlength="12" autocomplete="off" aria-label="Name">
+        <input id="try-date" type="date" aria-label="Date">
+      </div>
+    </form>
+  </figure>
+
+  <figure class="phone-col">
+    <div class="phone screen-rec">
+      <video lang="ko" src="assets/home/dc-decorate-loop.mp4" poster="assets/home/dc-decorate-poster.webp" muted loop playsinline preload="none" aria-label="데이카운트 꾸미기 화면 녹화: 사진을 깔고, 강아지를 오려 스티커로 붙이고, 눈 내리기 효과를 켠다"></video>
+      <img lang="en" src="assets/features/dc-deco-editor-en.webp" width="600" height="1253" alt="DayCount Decorate editor with a Christmas sticker, snow and a toolbar" loading="lazy" decoding="async">
+    </div>
+    <figcaption><span lang="en">Decorate: a photo, a sticker cut out of it, then snow.</span><span lang="ko">꾸미기: 사진 깔고, 강아지만 쏙 오려서, 눈 내리기. 실제 화면 녹화.</span></figcaption>
+  </figure>
+</div>

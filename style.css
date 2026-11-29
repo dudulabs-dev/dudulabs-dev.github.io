@@ -58,7 +58,6 @@ html[data-lang=en] [lang=ko]:not(html),html[data-lang=ko] [lang=en]:not(html){di
  .gnav .in{gap:18px}
  .shots img:nth-child(n+3){display:none}
 }
-@media (max-width:480px){.gnav .app{display:none}}
 /* app detail pages: theme bands (headline + one-line items, optional screenshot bleeding off the bottom) */
 .band{padding:80px 22px;background:var(--canvas)}.band.parch{background:var(--parch)}
 .band .wrap{max-width:980px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:64px;align-items:end}

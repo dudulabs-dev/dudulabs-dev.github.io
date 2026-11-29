@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>dudulabs</title>
-<meta name="description" content="Two numbers I check every day, so I made an iPhone app for each. DayCount and Muscle Memory by dudulabs.">
+<meta name="description" content="iPhone apps by one indie developer: DayCount, Muscle Memory.">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="assets/home.css">
 <script>(function(){var s=localStorage.getItem('lang');var l=s||((navigator.language||'en').toLowerCase().indexOf('ko')===0?'ko':'en');document.documentElement.setAttribute('data-lang',l);window.toggleLang=function(){var n=document.documentElement.getAttribute('data-lang')==='ko'?'en':'ko';document.documentElement.setAttribute('data-lang',n);localStorage.setItem('lang',n);document.dispatchEvent(new Event('langchange'))}})()</script>
@@ -12,65 +12,69 @@
 <body class="home">
 <nav class="gnav"><div class="in">
 <a class="mark" href="index.html">dudulabs</a>
-<a class="app" href="daycount/"><span lang="en">DayCount</span><span lang="ko">데이카운트</span></a><a class="app" href="musclememory/"><span lang="en">Muscle Memory</span><span lang="ko">머슬메모리</span></a>
+<a class="app" href="index.html#apps"><span lang="en">Apps</span><span lang="ko">앱</span></a>
 <button onclick="toggleLang()"><span lang="en">한국어</span><span lang="ko">English</span></button>
 </div></nav>
 <main>
-
-<!-- HERO: two real numbers, no pictures -->
 <section class="hero">
 <p class="hero-kicker"><span lang="en">Two numbers I check every day.</span><span lang="ko">매일 들여다보는 숫자가 두 개 있어요.</span></p>
 <div class="nums">
-  <a class="num" href="#daycount">
-    <span class="big">D-<span class="n" data-dday-n="12-25">0</span></span>
-    <span class="what"><span lang="en">days until Christmas</span><span lang="ko">크리스마스까지</span></span>
-    <span class="from"><span lang="en">from DayCount</span><span lang="ko">데이카운트에서</span></span>
-  </a>
-  <a class="num" href="#musclememory">
-    <span class="big"><span class="n" data-kg="72.5">0</span><small>kg</small></span>
-    <span class="what"><span lang="en">my next bench press</span><span lang="ko">다음 벤치프레스</span></span>
-    <span class="from"><span lang="en">from Muscle Memory</span><span lang="ko">머슬메모리에서</span></span>
-  </a>
+<a class="num" href="#app-daycount"><span class="big">D-<span class="n" data-dday-n="12-25">0</span></span><span class="what"><span lang="en">days until Christmas</span><span lang="ko">크리스마스까지</span></span><span class="tick" data-tick="12-25"></span><span class="from"><span lang="en">from DayCount</span><span lang="ko">데이카운트에서</span></span></a>
+<a class="num" href="#app-musclememory"><span class="big"><span class="n" data-roll="72.5" data-decimals="1">0</span><small>kg</small></span><span class="what"><span lang="en">my next bench press</span><span lang="ko">다음 벤치프레스</span></span><span class="from"><span lang="en">from Muscle Memory</span><span lang="ko">머슬메모리에서</span></span></a>
 </div>
 <p class="hero-sub"><span lang="en">So I made an app for each. One person builds them, and uses them every day.</span><span lang="ko">그래서 앱을 하나씩 만들었어요. 혼자 만들고, 매일 씁니다.</span></p>
-<a class="scroll-cue" href="#daycount"><span lang="en">Where the numbers come from</span><span lang="ko">이 숫자들이 어디서 왔는지</span><i aria-hidden="true">↓</i></a>
+<p class="hero-count"><span lang="en">2 apps on the App Store · 9 updates since the first release</span><span lang="ko">App Store에 앱 2개 · 첫 출시 이후 업데이트 9번</span></p>
+<a class="scroll-cue" href="#apps"><span lang="en">Where the numbers come from</span><span lang="ko">이 숫자들이 어디서 왔는지</span><i aria-hidden="true">↓</i></a>
 </section>
-
-<!-- DAYCOUNT -->
-<section class="act parch" id="daycount">
-<header class="act-head reveal">
+<div id="apps">
+<section class="act parch" id="app-daycount">
+<header class="act-head">
 <p class="eyebrow"><span lang="en">DayCount</span><span lang="ko">데이카운트</span></p>
-<h2><span lang="en">That <span class="js-dday" data-dday="12-25">D-0</span> lives on my Home Screen.</span><span lang="ko"><span class="js-dday" data-dday="12-25">D-0</span>은 홈 화면에 살아요.</span></h2>
-<p class="tag"><span lang="en">Widgets that count to your big days. Decorate them with photos, stickers and snow.</span><span lang="ko">중요한 날까지 남은 날을 위젯으로. 사진·스티커·눈 내리기로 꾸며요.</span></p>
+<p class="why"><span lang="en">Keep remembering big days too late? The count sits on your Home Screen.</span><span lang="ko">중요한 날을 늘 지나고 나서 떠올린다면, 남은 날을 홈 화면에 띄워 두세요.</span></p>
+<h2><span lang="en">That <span class="js-dday" data-dday="12-25">D</span> lives on my Home Screen.</span><span lang="ko"><span class="js-dday" data-dday="12-25">D</span>은 홈 화면에 살아요.</span></h2>
+<p class="tag"><span lang="en">Countdown widgets for the days that matter.</span><span lang="ko">중요한 날을 홈 화면 위젯으로.</span></p>
 <div class="links"><a class="store" href="https://apps.apple.com/app/id6834637942"><span lang="en">Download on the App Store</span><span lang="ko">App Store에서 받기</span></a><a class="more" href="daycount/"><span lang="en">Learn more</span><span lang="ko">자세히 보기</span></a></div>
 </header>
-
+<div class="reveal">
+<!-- Featured block for the home page (optional per app). Inserted below the app's heading; paths are relative to the site root.
+     Home Screen = real simulator capture (labels and dates removed) + live HTML on top, so the counts follow the visitor's date. -->
 <div class="stage">
-  <figure class="phone-col reveal">
-    <div class="phone home-screen" role="img" aria-label="iPhone Home Screen with DayCount widgets">
-      <div class="sbar"><span class="clock">9:41</span><span class="island"></span><span class="sig">5G</span></div>
-      <div class="wgrid">
-        <div class="w w-s blue"><img src="assets/home/st-xmas-tree.webp" alt="" width="40" height="56"><b><span lang="en">Christmas</span><span lang="ko">크리스마스</span></b><em data-date="12-25"></em><strong class="js-dday" data-dday="12-25">D-0</strong></div>
-        <div class="w w-s pink"><img src="assets/home/st-b-heart.webp" alt="" width="44" height="39"><b><span lang="en">Our day</span><span lang="ko">우리 기념일</span></b><em data-date="2026-12-11"></em><strong class="js-dday" data-dday="2026-12-11">D-0</strong></div>
-        <div class="w w-l">
-          <div class="tile2 blue"><img src="assets/home/st-b-cake.webp" alt="" width="40" height="45"><b><span lang="en">Mom's birthday</span><span lang="ko">엄마 생일</span></b><em data-date="2027-03-14"></em><strong class="js-dday" data-dday="2027-03-14">D-0</strong></div>
-          <div class="tile2 orange"><img src="assets/home/st-b-plane.webp" alt="" width="44" height="40"><b><span lang="en">Trip</span><span lang="ko">여행</span></b><em data-date="2027-02-14"></em><strong class="js-dday" data-dday="2027-02-14">D-0</strong></div>
-          <div class="tile2 pink"><b><span lang="en">New Year</span><span lang="ko">새해</span></b><em data-date="01-01"></em><strong class="js-dday" data-dday="01-01">D-0</strong></div>
-          <div class="tile2 mine empty" id="mine"><span class="plus" aria-hidden="true">+</span><b id="mine-name"></b><em id="mine-date"></em><strong id="mine-d"></strong></div>
-        </div>
+  <figure class="phone-col">
+    <div class="hs" role="img" aria-label="iPhone Home Screen with a large DayCount widget">
+      <img class="hs-bg" src="assets/home/dc-homescreen.webp" width="660" height="1434" alt="" loading="lazy" decoding="async">
+      <div class="hs-widget">
+        <div class="wt green"><img src="assets/home/w-tree.webp" alt=""><b><span lang="en">Christmas</span><span lang="ko">크리스마스</span> ★</b><em data-date="12-25"></em><strong class="js-dday" data-dday="12-25"></strong></div>
+        <div class="wt peach"><img src="assets/home/w-bear.webp" alt=""><b><span lang="en">Since we met</span><span lang="ko">우리 만난 지</span> ★</b><em data-date="2025-10-07"></em><strong class="js-since" data-since="2025-10-07"></strong></div>
+        <div class="wt blue"><img src="assets/home/w-palm.webp" alt=""><b><span lang="en">Trip</span><span lang="ko">여행</span></b><em data-date="2027-01-09"></em><strong class="js-dday" data-dday="2027-01-09"></strong></div>
+        <div class="wt yellow" id="mine"><img src="assets/home/w-pencil.webp" alt=""><b id="mine-name"><span lang="en">Exam</span><span lang="ko">토익 시험</span></b><em id="mine-date" data-date="2027-01-23"></em><strong id="mine-d" class="js-dday" data-dday="2027-01-23"></strong></div>
       </div>
-      <p class="wlabel"><span lang="en">DayCount widgets, small and large</span><span lang="ko">데이카운트 위젯 · 소형, 대형</span></p>
+      <span class="hs-l" style="left:49.8%;top:29.5%"><span lang="en">DayCount</span><span lang="ko">데이카운트</span></span>
+      <span class="hs-cal-wd js-weekday" style="left:15.5%;top:33.9%"></span>
+      <span class="hs-cal-d js-day" style="left:15.6%;top:36.4%"></span>
+      <span class="hs-l" style="left:15.5%;top:40.9%"><span lang="en">Calendar</span><span lang="ko">캘린더</span></span>
+      <span class="hs-l" style="left:38.3%;top:40.9%"><span lang="en">Photos</span><span lang="ko">사진</span></span>
+      <span class="hs-calw-wd js-weekday" style="left:57.3%;top:34.8%"></span>
+      <span class="hs-calw-d js-day" style="left:57.3%;top:36.7%"></span>
+      <span class="hs-calw-n" style="left:57.3%;top:43.8%"><span lang="en">No events today</span><span lang="ko">오늘 이벤트 없음</span></span>
+      <span class="hs-l" style="left:15.5%;top:52.3%"><span lang="en">Reminders</span><span lang="ko">미리 알림</span></span>
+      <span class="hs-l" style="left:38.5%;top:52.3%">News</span>
+      <span class="hs-l" style="left:72.7%;top:52.3%"><span lang="en">Calendar</span><span lang="ko">캘린더</span></span>
+      <span class="hs-l" style="left:15.5%;top:63.6%"><span lang="en">Maps</span><span lang="ko">지도</span></span>
+      <span class="hs-l" style="left:38.5%;top:63.6%"><span lang="en">Health</span><span lang="ko">건강</span></span>
+      <span class="hs-l" style="left:61.4%;top:63.6%"><span lang="en">Wallet</span><span lang="ko">지갑</span></span>
+      <span class="hs-l" style="left:84.1%;top:63.6%"><span lang="en">Settings</span><span lang="ko">설정</span></span>
+      <span class="hs-l hs-search" style="left:52.6%;top:81.3%"><span lang="en">Search</span><span lang="ko">검색</span></span>
     </div>
-    <form class="try" id="try" onsubmit="return false">
-      <p><span lang="en">Fill the empty slot. It counts from today.</span><span lang="ko">빈칸을 채워 보세요. 오늘 기준으로 세요.</span></p>
+    <form class="try" onsubmit="return false">
+      <p><span lang="en">Change the last one. It counts from today.</span><span lang="ko">마지막 칸을 바꿔 보세요. 오늘 기준으로 세요.</span></p>
       <div class="try-row">
-        <input id="try-name" maxlength="14" autocomplete="off" aria-label="Name">
+        <input id="try-name" maxlength="12" autocomplete="off" aria-label="Name">
         <input id="try-date" type="date" aria-label="Date">
       </div>
     </form>
   </figure>
 
-  <figure class="phone-col reveal">
+  <figure class="phone-col">
     <div class="phone screen-rec">
       <video lang="ko" src="assets/home/dc-decorate-loop.mp4" poster="assets/home/dc-decorate-poster.webp" muted loop playsinline preload="none" aria-label="데이카운트 꾸미기 화면 녹화: 사진을 깔고, 강아지를 오려 스티커로 붙이고, 눈 내리기 효과를 켠다"></video>
       <img lang="en" src="assets/features/dc-deco-editor-en.webp" width="600" height="1253" alt="DayCount Decorate editor with a Christmas sticker, snow and a toolbar" loading="lazy" decoding="async">
@@ -78,70 +82,22 @@
     <figcaption><span lang="en">Decorate: a photo, a sticker cut out of it, then snow.</span><span lang="ko">꾸미기: 사진 깔고, 강아지만 쏙 오려서, 눈 내리기. 실제 화면 녹화.</span></figcaption>
   </figure>
 </div>
-</section>
 
-<!-- MUSCLE MEMORY -->
-<section class="act dark" id="musclememory">
-<header class="act-head reveal">
-<p class="eyebrow"><span lang="en">Muscle Memory</span><span lang="ko">머슬메모리</span></p>
-<h2><span lang="en">72.5kg isn't a guess.</span><span lang="ko">72.5kg은 감이 아니에요.</span></h2>
-<p class="tag"><span lang="en">Log a set in one tap. Last time decides what you lift next time.</span><span lang="ko">한 번 눌러 세트 기록. 지난번 기록이 다음 무게를 정해요.</span></p>
-<div class="links"><a class="store" href="https://apps.apple.com/app/id6834974384"><span lang="en">Download on the App Store</span><span lang="ko">App Store에서 받기</span></a><a class="more" href="musclememory/"><span lang="en">Learn more</span><span lang="ko">자세히 보기</span></a></div>
-</header>
-
-<div class="stage">
-  <figure class="phone-col reveal">
-    <div class="mm" id="mm">
-      <div class="mm-top">
-        <div><b><span lang="en">Bench press</span><span lang="ko">벤치프레스</span></b><small><span lang="en">4 sets · 6–10 reps</span><span lang="ko">4세트 · 6~10회</span></small></div>
-        <span class="mm-count"><span id="mm-done">2</span>/4</span>
-      </div>
-      <div class="mm-meta"><span class="mm-chip"><span lang="en">Today 70kg</span><span lang="ko">오늘 70kg</span></span><span class="mm-last"><span lang="en">Last time 67.5×10</span><span lang="ko">지난번 67.5×10</span></span></div>
-      <ol class="mm-sets" id="mm-sets" aria-live="polite"></ol>
-      <div class="mm-live" id="mm-live">
-        <div class="mm-step"><button type="button" data-k="w" data-d="-2.5" aria-label="minus 2.5 kg">−</button><span><b id="mm-w">70</b><i>kg</i></span><button type="button" data-k="w" data-d="2.5" aria-label="plus 2.5 kg">+</button></div>
-        <div class="mm-step"><button type="button" data-k="r" data-d="-1" aria-label="minus 1 rep">−</button><span><b id="mm-r">10</b><i><span lang="en">reps</span><span lang="ko">회</span></i></span><button type="button" data-k="r" data-d="1" aria-label="plus 1 rep">+</button></div>
-        <button type="button" class="mm-go" id="mm-go"><span lang="en">Finish set <span class="sn">3</span></span><span lang="ko"><span class="sn">3</span>세트 완료</span> ✓</button>
-      </div>
-      <div class="mm-rest" id="mm-rest" hidden>
-        <p><span lang="en">Rest</span><span lang="ko">휴식</span></p>
-        <b id="mm-t">1:30</b>
-        <button type="button" id="mm-skip"><span lang="en">Skip</span><span lang="ko">건너뛰기</span></button>
-      </div>
-      <div class="mm-end" id="mm-end" hidden>
-        <p><span lang="en">Done for today. Next time</span><span lang="ko">오늘 끝. 다음엔</span></p>
-        <b><span id="mm-next">72.5</span><i>kg</i></b>
-        <p class="mm-why" id="mm-why-up"><span lang="en">Every set hit 10 reps, so +2.5kg.</span><span lang="ko">모든 세트가 10회를 채워서 +2.5kg.</span></p>
-        <p class="mm-why" id="mm-why-same" hidden><span lang="en">A set fell short of 10 reps. Same weight, more reps first.</span><span lang="ko">10회를 못 채운 세트가 있어서 무게는 그대로, 횟수부터.</span></p>
-        <button type="button" id="mm-again"><span lang="en">Watch again</span><span lang="ko">다시 보기</span></button>
-      </div>
-    </div>
-    <figcaption><span lang="en">Tap it. A web copy of the Today tab; rest runs 10× faster here.</span><span lang="ko">눌러 보세요. 오늘 탭을 웹으로 옮긴 데모예요. 휴식은 10배 빨라요.</span></figcaption>
-  </figure>
-
-  <figure class="phone-col reveal">
-    <div class="phone shot">
-      <img lang="en" src="assets/shots/mm-month-en.png" width="560" height="1216" alt="Muscle Memory month calendar with the muscle groups trained each day" loading="lazy" decoding="async">
-      <img lang="ko" src="assets/shots/mm-month-ko.png" width="560" height="1216" alt="날마다 한 부위가 적힌 머슬메모리 한 달 달력" loading="lazy" decoding="async">
-    </div>
-    <figcaption><span lang="en">A month of sets, in the real app.</span><span lang="ko">한 달 쌓이면 이렇게. 실제 앱 화면.</span></figcaption>
-  </figure>
 </div>
+<div class="rel"><h3><span lang="en">6 updates since the first release</span><span lang="ko">첫 출시 이후 업데이트 6번</span></h3><ol><li><span class="v">1.7.1</span><span class="t"><span lang="en">Cleaner edges on stickers cut out of photos.</span><span lang="ko">사진에서 오린 스티커 가장자리를 깔끔하게.</span></span><time>2026.11.27</time></li><li><span class="v">1.7</span><span class="t"><span lang="en">Decorate cards and widgets: stickers, photo cutouts, snow and other effects.</span><span lang="ko">카드와 위젯 꾸미기: 스티커, 사진 오리기, 눈 내리기 같은 효과.</span></span><time>2026.11.26</time></li><li><span class="v">1.5</span><span class="t"><span lang="en">Pick your own reminder days and time. Backup file.</span><span lang="ko">알림 날짜와 시간을 직접 고르기, 백업 파일.</span></span><time>2026.11</time></li><li><span class="v">1.3</span><span class="t"><span lang="en">Year by Year: a note and a to-do list for each year.</span><span lang="ko">해마다 기록: 해마다 메모와 할 일.</span></span><time>2026.11</time></li><li><span class="v">1.2</span><span class="t"><span lang="en">Emoji icons, 28 colours, app icon colours.</span><span lang="ko">이모지 아이콘, 색 28가지, 앱 아이콘 색.</span></span><time>2026.11</time></li></ol></div>
 </section>
-
-<!-- MAKER -->
+<section class="more-apps"><div class="more-in">
+<h2 class="reveal"><span lang="en">Also by dudulabs</span><span lang="ko">dudulabs의 다른 앱</span></h2>
+<ul class="cards n1">
+<li class="card reveal" id="app-musclememory"><a class="card-shot" href="musclememory/" tabindex="-1" aria-hidden="true"><img lang="en" src="assets/shots/mm-today-en.png" alt="" loading="lazy" decoding="async"><img lang="ko" src="assets/shots/mm-today-ko.png" alt="" loading="lazy" decoding="async"></a><div class="card-body"><p class="card-meta"><span lang="en">iPhone</span><span lang="ko">iPhone</span> · <span lang="en">Updated 1.3 · 2026.11.29</span><span lang="ko">업데이트 1.3 · 2026.11.29</span></p><h3><span lang="en">Muscle Memory</span><span lang="ko">머슬메모리</span></h3><p class="card-why"><span lang="en">Can't remember what you lifted last time? It tells you what to lift today.</span><span lang="ko">헬스장에서 지난번 몇 kg 들었는지 기억이 안 난다면, 오늘 들 무게를 정해 줘요.</span></p><div class="links"><a class="store" href="https://apps.apple.com/app/id6834974384"><span lang="en">Download on the App Store</span><span lang="ko">App Store에서 받기</span></a><a class="more" href="musclememory/"><span lang="en">Learn more</span><span lang="ko">자세히 보기</span></a></div></div></li>
+</ul>
+</div></section>
+</div>
 <section class="maker">
 <div class="maker-in reveal">
-<h2><span lang="en">One person, two apps, and a changelog.</span><span lang="ko">한 사람, 앱 두 개, 그리고 업데이트 기록.</span></h2>
-<p class="lead"><span lang="en">I plan, build and test them myself, on my own phone first. Here is what has shipped since the first release.</span><span lang="ko">기획도 개발도 테스트도 혼자, 제 폰에서 먼저 써 봐요. 첫 출시 이후 나간 것들이에요.</span></p>
-<ol class="log">
-<li><time datetime="2026-11-29">2026.11.29</time><span><b><span lang="en">Muscle Memory 1.3</span><span lang="ko">머슬메모리 1.3</span></b><span lang="en">Month calendar, rest timer on the Lock Screen, New PR.</span><span lang="ko">한 달 달력, 잠금화면 휴식 타이머, 신기록 알림.</span></span></li>
-<li><time datetime="2026-11-27">2026.11.27</time><span><b><span lang="en">DayCount 1.7.1</span><span lang="ko">데이카운트 1.7.1</span></b><span lang="en">Cleaner edges on stickers cut out of photos.</span><span lang="ko">사진에서 오린 스티커 가장자리를 깔끔하게.</span></span></li>
-<li><time datetime="2026-11-26">2026.11.26</time><span><b><span lang="en">DayCount 1.7</span><span lang="ko">데이카운트 1.7</span></b><span lang="en">Decorate, Christmas stickers, snow and other effects.</span><span lang="ko">꾸미기, 크리스마스 스티커, 눈 내리기 같은 효과.</span></span></li>
-<li><time datetime="2026-11-18">2026.11.18</time><span><b><span lang="en">Muscle Memory, first release</span><span lang="ko">머슬메모리 첫 출시</span></b></span></li>
-<li><time datetime="2026-11-17">2026.11.17</time><span><b><span lang="en">DayCount, first release</span><span lang="ko">데이카운트 첫 출시</span></b></span></li>
-</ol>
-<p class="ask"><span lang="en">Something annoying in either app? Tell me. I read every email.</span><span lang="ko">쓰다가 불편한 점이 있으면 알려 주세요. 메일은 전부 읽어요.</span></p>
+<h2><span lang="en">Made by one person.</span><span lang="ko">한 사람이 만들어요.</span></h2>
+<p class="lead"><span lang="en">I plan, build and test every app myself, on my own phone first, and keep updating the ones people use.</span><span lang="ko">기획도 개발도 테스트도 혼자, 제 폰에서 먼저 써 보고, 쓰는 분이 있는 앱은 계속 고쳐 나가요.</span></p>
+<p class="ask"><span lang="en">Something annoying in one of the apps? Tell me. I read every email.</span><span lang="ko">쓰다가 불편한 점이 있으면 알려 주세요. 메일은 전부 읽어요.</span></p>
 <div class="links left"><a class="pill" href="mailto:dudulabs.dev@gmail.com"><span lang="en">Email me</span><span lang="ko">메일 보내기</span></a></div>
 </div>
 </section>

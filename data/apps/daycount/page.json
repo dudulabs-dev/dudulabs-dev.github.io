@@ -1,0 +1,814 @@
+{
+ "bands": [
+  {
+   "id": "decorate",
+   "title": {
+    "en": "Decorate your cards",
+    "ko": "카드를 꾸며요"
+   },
+   "lead": {
+    "en": "Backgrounds, stickers, text and effects, on the card and on the widget.",
+    "ko": "디데이 카드와 위젯을 내 마음대로 꾸며요."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Decorate",
+      "ko": "꾸미기"
+     },
+     "text": {
+      "en": "In Decorate on the detail screen, add backgrounds, stickers, text, drawings, effects and filters, then drag, pinch and rotate.",
+      "ko": "상세 화면의 ‘꾸미기’에서 배경·스티커·글자·손그림·효과·필터를 얹고, 손가락으로 옮기고 키우고 돌려요."
+     }
+    },
+    {
+     "title": {
+      "en": "On the widget too",
+      "ko": "위젯에도 그대로"
+     },
+     "text": {
+      "en": "A decorated D-Day shows the same design on your Home Screen widget, and the count stays up to date.",
+      "ko": "꾸민 디데이는 홈 화면 위젯에도 같은 모습으로 나오고, 숫자는 오늘 기준으로 바뀌어요."
+     }
+    },
+    {
+     "title": {
+      "en": "Your own stickers",
+      "ko": "나만의 스티커"
+     },
+     "text": {
+      "en": "Lift a person or object out of a photo to make a sticker. Photos are processed only on your device.",
+      "ko": "사진에서 사람이나 물건만 오려 나만의 스티커로 만들어요. 사진은 기기 안에서만 처리돼요."
+     }
+    },
+    {
+     "title": {
+      "en": "Undo, redo and drafts",
+      "ko": "되돌리기와 임시 저장"
+     },
+     "text": {
+      "en": "Step back and forward through your edits. Leave halfway and DayCount offers to pick up where you left off.",
+      "ko": "편집을 한 단계씩 되돌리고 다시 해요. 중간에 나가도 이어서 할 수 있어요."
+     }
+    }
+   ],
+   "img": {
+    "name": "dc-deco-home",
+    "alt": {
+     "en": "DayCount list with decorated cards: a pink 100 days card, a Christmas D-30 card and a New Year party card",
+     "ko": "분홍 100일째 카드, 크리스마스 D-30 카드, 연말 파티 카드 등 꾸민 카드가 보이는 데이카운트 목록"
+    },
+    "h": 1253
+   }
+  },
+  {
+   "id": "christmas",
+   "title": {
+    "en": "Christmas stickers and effects",
+    "ko": "크리스마스 스티커와 효과"
+   },
+   "lead": {
+    "en": "A Christmas pack for the season, ready in one tap.",
+    "ko": "연말 분위기를 한 번에 입혀요."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "14 Christmas stickers",
+      "ko": "크리스마스 스티커 14개"
+     },
+     "text": {
+      "en": "A wreath, a tree, a candy cane, snowflakes, gifts and more.",
+      "ko": "리스, 트리, 지팡이 사탕, 눈 결정, 선물 상자 등이 있어요."
+     }
+    },
+    {
+     "title": {
+      "en": "Effects",
+      "ko": "효과"
+     },
+     "text": {
+      "en": "Snow, twinkling lights, confetti, hearts and fireworks. They keep moving in the app, in a GIF and in a video.",
+      "ko": "눈·반짝이 전구·색종이·하트·불꽃 효과. 앱에서도, GIF와 영상에서도 계속 움직여요."
+     }
+    },
+    {
+     "title": {
+      "en": "8 one-tap templates",
+      "ko": "한 번에 입히는 템플릿 8개"
+     },
+     "text": {
+      "en": "Start from a ready-made look and change anything you like.",
+      "ko": "만들어 둔 모습으로 시작해서 마음에 드는 대로 바꿔요."
+     }
+    },
+    {
+     "title": {
+      "en": "Milestone cards",
+      "ko": "기념일 카드"
+     },
+     "text": {
+      "en": "On day 100, anniversaries, D-30, the day itself and birthdays, a decorated share card is already prepared. Tap the reminder to open it.",
+      "ko": "100일째·주년·D-30·D-Day·생일에는 꾸민 공유 카드가 미리 준비돼요. 알림을 누르면 바로 열려요."
+     }
+    }
+   ],
+   "img": {
+    "name": "dc-deco-editor",
+    "alt": {
+     "en": "Decorate editor with a Christmas sticker, snow and a toolbar",
+     "ko": "크리스마스 스티커와 눈 효과, 도구 막대가 있는 꾸미기 화면"
+    },
+    "h": 1253
+   }
+  },
+  {
+   "id": "widgets",
+   "title": {
+    "en": "Widgets and a tidy list",
+    "ko": "위젯, 그리고 깔끔한 목록"
+   },
+   "lead": {
+    "en": "See every big day without opening the app.",
+    "ko": "앱을 열지 않아도 중요한 날이 보여요."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Three widget sizes",
+      "ko": "위젯 3가지 크기"
+     },
+     "text": {
+      "en": "Small, medium and large show 1, 4 or 6 D-Days.",
+      "ko": "소형·중형·대형에 디데이를 1개, 4개, 6개까지 보여 줘요."
+     }
+    },
+    {
+     "title": {
+      "en": "Choose what each widget shows",
+      "ko": "위젯마다 보여 줄 디데이 고르기"
+     },
+     "text": {
+      "en": "Touch and hold a widget, tap Edit Widget, and pick its D-Days.",
+      "ko": "위젯을 길게 눌러 위젯 편집에서 디데이를 골라요."
+     }
+    },
+    {
+     "title": {
+      "en": "Sort your way",
+      "ko": "정렬은 내 마음대로"
+     },
+     "text": {
+      "en": "Favorites first, nearest date, recently added, or drag into your own order. Widgets follow it.",
+      "ko": "즐겨찾기 우선, 가까운 순, 최근 등록 순, 직접 정한 순. 위젯도 같은 순서를 따라요."
+     }
+    },
+    {
+     "title": {
+      "en": "Favorites and themes",
+      "ko": "즐겨찾기와 테마 필터"
+     },
+     "text": {
+      "en": "Star the ones that matter and filter the list by theme.",
+      "ko": "중요한 디데이에 별을 달고, 테마별로 모아 봐요."
+     }
+    },
+    {
+     "title": {
+      "en": "Pull to refresh",
+      "ko": "당겨서 새로고침"
+     },
+     "text": {
+      "en": "Pull the list down to recount from today.",
+      "ko": "목록을 아래로 당기면 오늘 기준으로 다시 계산해요."
+     }
+    }
+   ],
+   "img": {
+    "name": "dc-home",
+    "alt": {
+     "en": "DayCount list with theme filters, favorites and D-Day counts",
+     "ko": "테마 필터, 즐겨찾기, 디데이 목록이 보이는 데이카운트 홈 화면"
+    },
+    "h": 1253
+   }
+  },
+  {
+   "id": "add",
+   "title": {
+    "en": "Add a D-Day in seconds",
+    "ko": "몇 초 만에 디데이 등록"
+   },
+   "lead": {
+    "en": "Pick a theme, type a title, choose the date.",
+    "ko": "테마를 고르고, 제목을 쓰고, 날짜만 고르세요."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Quick templates",
+      "ko": "빠른 템플릿"
+     },
+     "text": {
+      "en": "Anniversary, exam, trip, birthday, wedding, due date, diet, 100 days and more.",
+      "ko": "기념일·시험·여행·생일·결혼·출산 예정일·다이어트·100일·전역 등."
+     }
+    },
+    {
+     "title": {
+      "en": "Count down or count up",
+      "ko": "남은 날과 지난 날"
+     },
+     "text": {
+      "en": "D- for what is ahead, D+ for the days since.",
+      "ko": "남은 날(D-)과 지난 날(D+)을 모두 세요."
+     }
+    },
+    {
+     "title": {
+      "en": "Start date as Day 1",
+      "ko": "시작일을 1일로"
+     },
+     "text": {
+      "en": "Turn it on for a D-Day to count the first day as Day 1, the way “100 days” is counted.",
+      "ko": "만난 날을 1일로 세는 방식을 디데이마다 켜고 끌 수 있어요."
+     }
+    },
+    {
+     "title": {
+      "en": "Repeats, age and anniversaries",
+      "ko": "반복, 만 나이, 주년"
+     },
+     "text": {
+      "en": "Repeat yearly, monthly or weekly. Birthdays show age, anniversaries show the year count.",
+      "ko": "매년·매월·매주 반복. 생일은 만 나이, 기념일은 주년을 보여 줘요."
+     }
+    },
+    {
+     "title": {
+      "en": "Lunar dates",
+      "ko": "음력 날짜"
+     },
+     "text": {
+      "en": "Lunar birthdays are recalculated every year.",
+      "ko": "음력 생일도 매년 알아서 계산해요."
+     }
+    },
+    {
+     "title": {
+      "en": "Duplicate check",
+      "ko": "중복 확인"
+     },
+     "text": {
+      "en": "Saving a D-Day you already have? DayCount asks first.",
+      "ko": "같은 디데이를 또 저장하려고 하면 먼저 알려 드려요."
+     }
+    }
+   ],
+   "img": {
+    "name": "dc-composer",
+    "alt": {
+     "en": "New D-Day screen with theme chips, a date wheel and repeat options",
+     "ko": "테마 칩, 날짜 휠, 반복 옵션이 있는 새 디데이 화면"
+    },
+    "h": 1253
+   }
+  },
+  {
+   "id": "reminders",
+   "title": {
+    "en": "Reminders you set",
+    "ko": "알림은 내가 정해요"
+   },
+   "lead": {
+    "en": "Choose the days and the time, for each D-Day.",
+    "ko": "디데이마다 날짜와 시간을 골라요."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Pick the days",
+      "ko": "알림 날짜"
+     },
+     "text": {
+      "en": "30, 7, 3 or 1 day before, or the day itself. Any mix.",
+      "ko": "30일·7일·3일·1일 전과 당일 중 원하는 만큼 골라요."
+     }
+    },
+    {
+     "title": {
+      "en": "Pick the time",
+      "ko": "알림 시간"
+     },
+     "text": {
+      "en": "Every D-Day has its own reminder time.",
+      "ko": "디데이마다 시간을 따로 정해요."
+     }
+    },
+    {
+     "title": {
+      "en": "Time Sensitive for birthdays and anniversaries",
+      "ko": "기념일은 시간 민감 알림"
+     },
+     "text": {
+      "en": "Reminders for the day before and the day itself can get through Focus. Turn this off in Settings.",
+      "ko": "생일·기념일의 D-1·당일 알림은 집중 모드에서도 놓치지 않아요. 설정에서 끌 수 있어요."
+     }
+    },
+    {
+     "title": {
+      "en": "To-dos in the reminder",
+      "ko": "할 일 개수도 함께"
+     },
+     "text": {
+      "en": "A reminder tells you how many to-dos are left for that year.",
+      "ko": "알림에 그해 남은 할 일 개수도 같이 알려 드려요."
+     }
+    }
+   ]
+  },
+  {
+   "id": "year",
+   "title": {
+    "en": "A record for every year",
+    "ko": "해마다 남기는 기록"
+   },
+   "lead": {
+    "en": "Birthdays and anniversaries come back every year. Your notes can too.",
+    "ko": "해마다 돌아오는 날, 그해의 메모도 남겨 두세요."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Notes and to-dos",
+      "ko": "메모와 할 일"
+     },
+     "text": {
+      "en": "Write a note and a checklist for each year of a D-Day.",
+      "ko": "디데이마다 그해의 메모와 할 일을 적어요."
+     }
+    },
+    {
+     "title": {
+      "en": "Copy last year's to-dos",
+      "ko": "작년 할 일 가져오기"
+     },
+     "text": {
+      "en": "Bring them in with one tap and check them off again.",
+      "ko": "한 번에 가져와 올해 다시 체크해요."
+     }
+    },
+    {
+     "title": {
+      "en": "Look back",
+      "ko": "지난해 다시 보기"
+     },
+     "text": {
+      "en": "This year stays open. Tap a past year to see it.",
+      "ko": "올해는 펼쳐져 있고, 지난해는 눌러서 볼 수 있어요."
+     }
+    },
+    {
+     "title": {
+      "en": "Age and which birthday",
+      "ko": "나이와 몇 번째"
+     },
+     "text": {
+      "en": "The detail screen shows the age and which birthday, or which anniversary, it is.",
+      "ko": "상세 화면에 만 나이와 몇 번째 생일(또는 주년)인지 나와요."
+     }
+    },
+    {
+     "title": {
+      "en": "Only on your iPhone",
+      "ko": "내 아이폰에만"
+     },
+     "text": {
+      "en": "Notes are never put into shared cards or links.",
+      "ko": "기록은 공유 카드나 링크에 들어가지 않아요."
+     }
+    }
+   ],
+   "img": {
+    "name": "dc-detail",
+    "alt": {
+     "en": "D-Day detail screen with age, which birthday it is, and Edit and Delete buttons",
+     "ko": "만 나이와 몇 번째 생일인지, 수정·삭제 버튼이 보이는 디데이 상세 화면"
+    },
+    "h": 1253
+   }
+  },
+  {
+   "id": "share",
+   "title": {
+    "en": "Share a D-Day",
+    "ko": "디데이 나누기"
+   },
+   "lead": {
+    "en": "Send it as an image, a GIF, a video or a link.",
+    "ko": "이미지, GIF, 영상, 링크로 보내 보세요."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Image, GIF or video",
+      "ko": "이미지, GIF, 영상"
+     },
+     "text": {
+      "en": "Save a card that looks like your widget, decorated or plain, as an image, an animated GIF or a video, in square or story size.",
+      "ko": "위젯 모양 카드를 꾸민 그대로 이미지, 움직이는 GIF, 영상으로 저장해요. 정사각형과 스토리 크기가 있어요."
+     }
+    },
+    {
+     "title": {
+      "en": "Instagram Stories",
+      "ko": "인스타그램 스토리"
+     },
+     "text": {
+      "en": "Send a story-size card straight to Instagram Stories. Use the share sheet for Messages, KakaoTalk and more.",
+      "ko": "스토리 크기 카드를 인스타그램 스토리로 바로 보내요. 카카오톡·메시지 등은 공유 시트로 보내요."
+     }
+    },
+    {
+     "title": {
+      "en": "Send as a link",
+      "ko": "링크로 보내기"
+     },
+     "text": {
+      "en": "Your friend taps it and adds the D-Day in one step. Only the title and date are in the link, and nothing is stored anywhere.",
+      "ko": "받은 사람이 링크를 누르면 바로 추가돼요. 제목과 날짜만 담기고, 어디에도 저장되지 않아요."
+     }
+    },
+    {
+     "title": {
+      "en": "Send a design",
+      "ko": "디자인 링크"
+     },
+     "text": {
+      "en": "Share a decoration as a link. Your friend opens it in DayCount and taps Use this design. Your photos, titles and dates are left out.",
+      "ko": "꾸민 디자인을 링크로 보내요. 받은 사람이 데이카운트에서 열고 ‘이 디자인 쓰기’를 누르면 적용돼요. 내 사진, 제목, 날짜는 빠져요."
+     }
+    },
+    {
+     "title": {
+      "en": "Celebrations",
+      "ko": "기념일 축하"
+     },
+     "text": {
+      "en": "On Day 100, anniversaries and the day itself, petals fall and you can send a card right away.",
+      "ko": "100일째, N주년, 디데이 당일에는 꽃잎과 축하 문구가 나와요. 바로 카드로 보낼 수 있어요."
+     }
+    },
+    {
+     "title": {
+      "en": "A new day",
+      "ko": "하루가 지나면"
+     },
+     "text": {
+      "en": "Open the app on a new day and the count rolls over from yesterday to today.",
+      "ko": "앱을 열면 남은 날이 어제에서 오늘로 넘어가는 모습을 보여 줘요."
+     }
+    }
+   ]
+  },
+  {
+   "id": "calendar",
+   "title": {
+    "en": "Add to your Calendar",
+    "ko": "캘린더에 추가"
+   },
+   "lead": {
+    "en": "One tap from the detail screen.",
+    "ko": "상세 화면에서 한 번에."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Add to Calendar",
+      "ko": "아이폰 캘린더에 추가"
+     },
+     "text": {
+      "en": "Tap the calendar button at the top of the detail screen to get an all-day event, ready to save.",
+      "ko": "상세 화면 위쪽의 캘린더 버튼을 누르면 하루 종일 일정으로 채워져요."
+     }
+    },
+    {
+     "title": {
+      "en": "Repeats and a reminder",
+      "ko": "반복과 하루 전 알림"
+     },
+     "text": {
+      "en": "Yearly, monthly or weekly repeats and a reminder the day before come along. Lunar D-Days are added once, on the next date.",
+      "ko": "매년·매월·매주 반복과 하루 전 알림까지 함께 들어가요. 음력 디데이는 다가오는 날짜로 한 번 추가돼요."
+     }
+    }
+   ]
+  },
+  {
+   "id": "style",
+   "title": {
+    "en": "Make it yours",
+    "ko": "내 취향대로"
+   },
+   "lead": {
+    "en": "Colors, emoji, and an app icon with a face.",
+    "ko": "색, 이모지, 그리고 표정이 바뀌는 앱 아이콘."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "An app icon with a face",
+      "ko": "표정이 바뀌는 앱 아이콘"
+     },
+     "text": {
+      "en": "The face changes as your next D-Day gets closer. Choose from 6 colors, or turn it off.",
+      "ko": "디데이가 다가오면 표정이 바뀌어요. 6가지 색 중에 고르고, 끌 수도 있어요."
+     }
+    },
+    {
+     "title": {
+      "en": "28 colors, or any color",
+      "ko": "28가지 색, 또는 직접"
+     },
+     "text": {
+      "en": "Your list and widget follow the color you choose.",
+      "ko": "고른 색으로 목록과 위젯이 바뀌어요. 원하는 색을 직접 골라도 돼요."
+     }
+    },
+    {
+     "title": {
+      "en": "Emoji icons",
+      "ko": "이모지 아이콘"
+     },
+     "text": {
+      "en": "Use any iPhone emoji as a D-Day's icon.",
+      "ko": "디데이마다 원하는 이모지를 아이콘으로 써요."
+     }
+    },
+    {
+     "title": {
+      "en": "9 appearances",
+      "ko": "화면 모드 9가지"
+     },
+     "text": {
+      "en": "System, Light and Dark, plus Cream, Blush, Sage, Sky, Midnight and Black.",
+      "ko": "시스템·라이트·다크에 크림·블러시·세이지·스카이·미드나잇·블랙."
+     }
+    },
+    {
+     "title": {
+      "en": "The DayCount character",
+      "ko": "홈 화면 캐릭터"
+     },
+     "text": {
+      "en": "The character on the Home screen changes its face with your next D-Day.",
+      "ko": "홈 화면의 캐릭터가 다가오는 디데이에 따라 표정을 바꿔요."
+     }
+    },
+    {
+     "title": {
+      "en": "8 languages",
+      "ko": "8개 언어"
+     },
+     "text": {
+      "en": "Korean, English, Japanese, Traditional Chinese, German, Spanish, French and Portuguese. Change it in Settings and widgets and reminders follow.",
+      "ko": "한국어·영어·일본어·중국어(번체)·독일어·스페인어·프랑스어·포르투갈어. 설정에서 바꾸면 위젯과 알림도 바로 바뀌어요."
+     }
+    }
+   ],
+   "img": {
+    "name": "dc-icon",
+    "alt": {
+     "en": "Four DayCount app icon faces that change as a D-Day gets closer",
+     "ko": "디데이가 다가오면 바뀌는 데이카운트 앱 아이콘 표정 4가지"
+    },
+    "h": 1253
+   }
+  },
+  {
+   "id": "backup",
+   "title": {
+    "en": "Backup and privacy",
+    "ko": "백업, 그리고 개인정보"
+   },
+   "lead": {
+    "en": "Your D-Days stay on your iPhone. The backup file is yours to keep.",
+    "ko": "디데이는 내 아이폰에만 있어요. 백업 파일은 직접 보관해요."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Backup file",
+      "ko": "백업 파일"
+     },
+     "text": {
+      "en": "Create one in Settings, save it to Files or send it to yourself. Open the file to restore.",
+      "ko": "설정에서 만들어 파일 앱에 저장하거나 카카오톡 ‘나와의 채팅’·메일로 보내 두세요. 그 파일을 열면 바로 불러와요."
+     }
+    },
+    {
+     "title": {
+      "en": "A nudge after 30 days",
+      "ko": "30일이 지나면 알림"
+     },
+     "text": {
+      "en": "If 30 days pass without a backup, DayCount reminds you gently in Settings and on the first screen.",
+      "ko": "백업한 지 30일이 지나면 설정과 첫 화면에서 가볍게 알려 드려요."
+     }
+    },
+    {
+     "title": {
+      "en": "Safe restore",
+      "ko": "안전한 불러오기"
+     },
+     "text": {
+      "en": "The file is checked first, and your current D-Days are kept as a snapshot before anything is replaced.",
+      "ko": "파일을 먼저 확인하고, 바꾸기 전에 지금 디데이를 따로 보관해요."
+     }
+    },
+    {
+     "title": {
+      "en": "Update notice",
+      "ko": "새 버전 안내"
+     },
+     "text": {
+      "en": "About once a day, DayCount reads its public version number from the App Store and shows a small notice when a new version is out. Nothing personal is sent, and offline nothing happens.",
+      "ko": "하루에 한 번 정도 App Store의 공개 버전 번호를 확인해 새 버전이 나오면 작게 알려 드려요. 개인 정보는 보내지 않고, 인터넷이 없으면 아무 일도 없어요."
+     }
+    },
+    {
+     "title": {
+      "en": "No account needed",
+      "ko": "가입 없이 바로"
+     },
+     "text": {
+      "en": "No sign-up, no tracking. Ads only play when you choose one to unlock a new decoration.",
+      "ko": "로그인과 추적은 없어요. 광고는 새 꾸미기를 열 때 원하면 한 편만 봐요."
+     }
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": {
+    "en": "How do I add the widget?",
+    "ko": "위젯은 어떻게 붙이나요?"
+   },
+   "a": {
+    "en": "Touch and hold an empty area of your Home Screen, tap Edit → Add Widget, search for DayCount, choose a size and tap Add Widget.",
+    "ko": "홈 화면 빈 곳을 길게 누르고 편집 → 위젯 추가 → DayCount를 검색해 크기를 고른 뒤 위젯 추가를 누르세요."
+   }
+  },
+  {
+   "q": {
+    "en": "Which D-Days does the widget show?",
+    "ko": "위젯에는 어떤 디데이가 나오나요?"
+   },
+   "a": {
+    "en": "By default, the same order as your list in the app, which follows the sort option you chose. To pick them yourself, touch and hold the widget, tap Edit Widget and choose the D-Days. Small shows 1, medium 4 and large 6.",
+    "ko": "기본은 앱 목록과 같은 순서예요. 앱에서 고른 정렬을 따라가요. 직접 고르려면 위젯을 길게 눌러 위젯 편집에서 디데이를 고르세요. 소형은 1개, 중형은 4개, 대형은 6개까지 보여요."
+   }
+  },
+  {
+   "q": {
+    "en": "The widget did not update.",
+    "ko": "위젯이 바로 안 바뀌어요."
+   },
+   "a": {
+    "en": "Widgets refresh automatically at midnight and usually soon after you edit a D-Day. Pulling the list down in the app recounts from today and reloads them. Removing and re-adding the widget also forces a refresh.",
+    "ko": "위젯은 자정마다, 그리고 디데이를 바꾼 뒤 보통 곧 새로고침돼요. 앱에서 목록을 아래로 당기면 오늘 기준으로 다시 계산하고 위젯도 다시 불러와요. 위젯을 지우고 다시 붙여도 바로 바뀌어요."
+   }
+  },
+  {
+   "q": {
+    "en": "Is my data backed up?",
+    "ko": "데이터가 백업되나요?"
+   },
+   "a": {
+    "en": "D-Days are stored only on your iPhone and there is no cloud sync. In Settings you can create a backup file and save it to Files or send it to yourself. DayCount reminds you if 30 days pass without a backup. Without a backup file, deleting the app deletes your D-Days.",
+    "ko": "디데이는 아이폰에만 저장되고 클라우드 동기화는 없어요. 설정에서 백업 파일을 만들어 파일 앱에 저장하거나 나에게 보내 둘 수 있어요. 백업한 지 30일이 지나면 알려 드려요. 백업 파일이 없으면 앱을 삭제할 때 디데이도 함께 지워져요."
+   }
+  },
+  {
+   "q": {
+    "en": "How do I move my D-Days to a new iPhone?",
+    "ko": "새 아이폰으로 옮기려면요?"
+   },
+   "a": {
+    "en": "Create a backup file in Settings and send it to yourself. On the new iPhone, install DayCount, open the file and choose DayCount, or use the restore option in Settings. The backup holds your D-Days, yearly notes and to-dos, reminder settings and sort order. App language, appearance, icon color and which D-Days each widget shows are not included.",
+    "ko": "설정에서 백업 파일을 만들어 나에게 보내 두세요. 새 아이폰에 데이카운트를 설치하고 그 파일을 열어 데이카운트를 고르거나, 설정의 불러오기를 쓰면 돼요. 디데이, 해마다 기록, 알림 설정, 정렬 순서가 담겨요. 앱 언어, 화면 모드, 아이콘 색, 위젯별 디데이 선택은 담기지 않아요."
+   }
+  },
+  {
+   "q": {
+    "en": "How do I send a D-Day to a friend?",
+    "ko": "친구에게 디데이를 보내려면요?"
+   },
+   "a": {
+    "en": "Open the D-Day and tap Share. Send a card image, or a link. When your friend taps the link, DayCount asks whether to add it. The link holds only the title and date, and your notes are left out. If they do not have the app, the link opens a page with an App Store button.",
+    "ko": "디데이 상세 화면에서 공유를 누르세요. 카드 이미지나 링크를 보낼 수 있어요. 받은 사람이 링크를 누르면 데이카운트에서 추가할지 물어봐요. 링크에는 제목과 날짜만 담기고 메모는 빠져요. 앱이 없으면 App Store 버튼이 있는 페이지가 열려요."
+   }
+  },
+  {
+   "q": {
+    "en": "How do reminders work?",
+    "ko": "알림은 어떻게 설정하나요?"
+   },
+   "a": {
+    "en": "When you add or edit a D-Day, choose which days to be reminded (30, 7, 3 or 1 day before, or the day itself) and the time. You can turn reminders off in Settings. Count-up D-Days have no reminders. For Time Sensitive reminders to come through a Focus, also allow DayCount in the Focus settings of iOS.",
+    "ko": "디데이를 등록하거나 고칠 때 알림 날짜(30일·7일·3일·1일 전, 당일)와 시간을 고르세요. 설정에서 알림을 끌 수 있어요. 지난 날(D+) 디데이에는 알림이 없어요. 시간 민감 알림이 집중 모드 중에도 오게 하려면 iOS 설정의 집중 모드에서 데이카운트를 허용해 두세요."
+   }
+  },
+  {
+   "q": {
+    "en": "How do I add a lunar date?",
+    "ko": "음력 날짜는 어떻게 넣나요?"
+   },
+   "a": {
+    "en": "In the new D-Day screen, switch the date from Solar to Lunar. With yearly repeat on, the date is recalculated every year.",
+    "ko": "새 디데이 화면에서 날짜를 양력에서 음력으로 바꾸세요. 매년 반복을 켜 두면 해마다 날짜를 다시 계산해요."
+   }
+  },
+  {
+   "q": {
+    "en": "What does “Start date as Day 1” do?",
+    "ko": "‘시작일을 1일로’는 뭔가요?"
+   },
+   "a": {
+    "en": "For a D-Day in the past, turning it on counts the start date as Day 1 (shown as Day N), so “Day 100” lands 99 days after the start. Off, the start date is D+0 and you see D+N.",
+    "ko": "지난 날 디데이에서 켜면 시작한 날을 1일로 세어 N일째로 보여 줘요. 그래서 100일째는 시작일 + 99일이에요. 끄면 시작일이 D+0이고 D+N으로 보여요."
+   }
+  },
+  {
+   "q": {
+    "en": "How do I delete a D-Day?",
+    "ko": "디데이는 어떻게 지우나요?"
+   },
+   "a": {
+    "en": "Swipe the D-Day left in the list and tap Delete, then confirm. The confirmation shows which D-Day you are deleting.",
+    "ko": "목록에서 디데이를 왼쪽으로 밀고 삭제를 누른 뒤 확인하세요. 확인창에 어떤 디데이인지 이름이 나와요."
+   }
+  },
+  {
+   "q": {
+    "en": "How do I add a D-Day to my Calendar?",
+    "ko": "캘린더에는 어떻게 추가하나요?"
+   },
+   "a": {
+    "en": "Open the D-Day and tap the calendar button at the top. iOS shows a new event already filled in. You choose whether to save it. DayCount does not read your calendar.",
+    "ko": "디데이 상세 화면 위쪽의 캘린더 버튼을 누르면 내용이 채워진 새 이벤트 화면이 열려요. 저장할지는 직접 정해요. 데이카운트는 캘린더를 읽지 않아요."
+   }
+  },
+  {
+   "q": {
+    "en": "How do I decorate a D-Day?",
+    "ko": "디데이는 어떻게 꾸미나요?"
+   },
+   "a": {
+    "en": "Open the D-Day and tap Decorate at the bottom. Pick a background, add stickers, text, drawings, effects or a filter, then tap Save. The design also shows on the Home Screen widget. To start over, reset the decoration from the detail screen menu.",
+    "ko": "디데이 상세 화면 아래쪽의 ‘꾸미기’를 누르세요. 배경을 고르고 스티커·글자·손그림·효과·필터를 얹은 뒤 저장을 누르면 돼요. 홈 화면 위젯에도 같은 디자인이 나와요. 처음으로 돌리려면 상세 화면 메뉴에서 꾸미기를 초기화하세요."
+   }
+  },
+  {
+   "q": {
+    "en": "Are my photos uploaded?",
+    "ko": "사진이 업로드되나요?"
+   },
+   "a": {
+    "en": "No. Photos you use to decorate a D-Day stay on your iPhone and are processed on the device. Design links do not include your photos.",
+    "ko": "아니요. 꾸미기에 쓴 사진은 아이폰에만 있고 기기 안에서 처리돼요. 디자인 링크에도 내 사진은 들어가지 않아요."
+   }
+  },
+  {
+   "q": {
+    "en": "How do I save a card as a GIF or video, or send it to Instagram Stories?",
+    "ko": "GIF·영상으로 저장하거나 인스타그램 스토리로 보내려면요?"
+   },
+   "a": {
+    "en": "Open the D-Day and tap Share, then choose the format. Image, GIF and video can be saved to Photos or sent from the share sheet. Instagram Stories needs the Instagram app; without it, the normal share sheet opens.",
+    "ko": "디데이 상세 화면에서 공유를 누르고 형식을 고르세요. 이미지·GIF·영상은 사진에 저장하거나 공유 시트로 보낼 수 있어요. 인스타그램 스토리는 인스타그램 앱이 있어야 하고, 없으면 일반 공유 시트가 열려요."
+   }
+  },
+  {
+   "q": {
+    "en": "A friend sent me a design link.",
+    "ko": "친구가 디자인 링크를 보냈어요."
+   },
+   "a": {
+    "en": "Tap the link. With DayCount installed it opens A friend's design, and nothing changes until you tap Use this design. Without the app, the link opens a page with an App Store button.",
+    "ko": "링크를 누르면 데이카운트에 ‘친구가 보낸 디자인’이 열리고, ‘이 디자인 쓰기’를 누르기 전에는 아무것도 바뀌지 않아요. 앱이 없으면 App Store 버튼이 있는 페이지가 열려요."
+   }
+  },
+  {
+   "q": {
+    "en": "What is the “new version available” notice?",
+    "ko": "‘새 버전이 있어요’ 안내는 뭔가요?"
+   },
+   "a": {
+    "en": "About once a day DayCount reads the public version number from the App Store and shows a small notice if a newer version exists. The request holds only the app's App Store ID and your region code. No personal data or D-Day contents are sent.",
+    "ko": "하루에 한 번 정도 App Store의 공개 버전 번호를 읽어 새 버전이 있으면 작게 알려 드려요. 앱의 App Store 번호와 지역 코드만 보내고, 개인정보나 디데이 내용은 보내지 않아요."
+   }
+  }
+ ]
+}
