@@ -178,6 +178,50 @@
      "ko": "첫 출시."
     }
    ]
+  },
+  {
+   "slug": "shiftcal",
+   "status": "soon",
+   "featured": false,
+   "name": {
+    "en": "내일근무",
+    "ko": "내일근무"
+   },
+   "why": {
+    "en": "Work rotating shifts? Today's and tomorrow's shift are the first thing you see, on the Home Screen too.",
+    "ko": "교대근무라면, 오늘과 내일 근무가 앱과 홈 화면에서 가장 먼저 보여요."
+   },
+   "tagline": {
+    "en": "A shift calendar for rotating schedules. Korean only.",
+    "ko": "교대근무 달력과 위젯."
+   },
+   "platform": {
+    "en": "iPhone",
+    "ko": "iPhone"
+   },
+   "appstore_id": "6840227798",
+   "icon": "assets/apps/shiftcal.png",
+   "shot": {
+    "en": "assets/shots/sc-calendar-en.png",
+    "ko": "assets/shots/sc-calendar-ko.png",
+    "alt": {
+     "en": "Today's shift and the month calendar",
+     "ko": "오늘 근무와 이번 달 달력"
+    }
+   },
+   "hero_shot": {
+    "name": "hero-sc-widgets",
+    "alt": {
+     "en": "Shift widgets on the Home Screen",
+     "ko": "홈 화면의 근무 위젯"
+    }
+   },
+   "tone": "parch",
+   "privacy_summary": {
+    "en": "collects no data",
+    "ko": "수집하는 정보 없음"
+   },
+   "releases": []
   }
  ]
 }

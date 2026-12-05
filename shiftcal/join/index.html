@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>근무표 — 내일근무</title>
+<meta name="description" content="받은 근무표에서 내 조를 고르면 달력으로 보여 줘요.">
+<meta property="og:title" content="근무표를 받았어요">
+<meta property="og:description" content="내 조만 고르면 근무 달력이 채워져요. · Pick your team to see the shift calendar.">
+<meta property="og:image" content="https://dudulabs-dev.github.io/assets/shots/sc-calendar-ko.png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+/* 근무 칸 색은 앱(내일근무 DESIGN.md, A안)과 같다. 앱 내용이라 사이트 강조색과 별개. */
+.sc{--bg:#fff;--ink:#111113;--muted:#6e6e73;--line:#e6e6ea;--accent:#d7361f;
+  --day:#ffb81c;--day-t:#231a00;--swing:#f26b2a;--swing-t:#260c00;--night:#1f3c88;--night-t:#fff;
+  --rest-bg:#e4eaf8;--rest-st:rgba(31,60,136,.30);--rest-t:#1f3c88;--off-bg:#e3f2e9;--off-t:#13703f;--leave:#13703f}
+@media (prefers-color-scheme:dark){
+  .sc{--bg:#000;--ink:#f5f5f7;--muted:#8e8e93;--line:#2c2c2e;--accent:#ff5a3c;--night:#3050b8;
+    --rest-bg:#141b30;--rest-st:rgba(110,140,235,.45);--rest-t:#a9bbf5;--off-bg:#0e2a1b;--off-t:#5cd394}
+  body{background:#000}
+}
+.sc{background:var(--bg);color:var(--ink);padding:40px 20px 56px}
+.sc .in{max-width:520px;margin:0 auto}
+.sc .eyebrow{font-size:15px;color:var(--muted);margin:0 0 6px}
+.sc h1{font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1.15;margin:0;word-break:keep-all;overflow-wrap:anywhere}
+.sc .lead{font-size:17px;margin:20px 0 4px;font-weight:600}
+.sc .note{font-size:14px;color:var(--muted);margin:0 0 12px}
+.t{position:relative;border-radius:7px;display:flex;align-items:center;justify-content:center;font-weight:700}
+.t.day{background:var(--day);color:var(--day-t)}
+.t.swing{background:var(--swing);color:var(--swing-t)}
+.t.night{background:var(--night);color:var(--night-t)}
+.t.duty{background:linear-gradient(135deg,var(--day) 50%,var(--night) 50%);color:var(--night-t)}
+.t.duty span{background:var(--night);border-radius:4px;padding:0 3px}
+.t.rest{background:repeating-linear-gradient(135deg,var(--rest-st) 0 2px,transparent 2px 7px),var(--rest-bg);color:var(--rest-t)}
+.t.off{background:var(--off-bg);color:var(--off-t)}
+.teams{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.teams li{border-bottom:1px solid var(--line)}
+.teams button{all:unset;box-sizing:border-box;display:block;width:100%;padding:12px 4px;cursor:pointer;border-radius:10px}
+.teams button:focus-visible{outline:2px solid var(--accent)}
+.teams .row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;font-size:16px;font-weight:600}
+.teams .row small{font-size:13px;color:var(--muted);font-weight:400}
+.teams .row .pick{font-size:14px;color:var(--accent);font-weight:600;visibility:hidden}
+.teams li.on .row .pick{visibility:visible}
+.teams li.on button{box-shadow:inset 3px 0 0 var(--accent);padding-left:12px}
+.strip{display:grid;grid-template-columns:repeat(14,1fr);gap:3px}
+.strip .t{height:26px;font-size:12px;border-radius:5px}
+.chosen{margin-top:28px}
+.band{height:116px;border-radius:16px;padding:14px 18px;display:flex;flex-direction:column;justify-content:space-between}
+.band .top{font-size:15px;font-weight:600;opacity:.85}
+.band .big{font-size:46px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.next{display:flex;gap:22px;margin:12px 2px 0;font-size:15px;color:var(--muted)}
+.next b{color:var(--ink);font-weight:600}
+.mhead{display:flex;justify-content:space-between;align-items:center;margin:26px 2px 10px}
+.mhead h2{font-size:24px;font-weight:600;margin:0}
+.mhead button{all:unset;cursor:pointer;width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;color:var(--ink);font-size:22px;border-radius:20px}
+.mhead button:focus-visible{outline:2px solid var(--accent)}
+.wk,.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.wk{font-size:12px;color:var(--muted);text-align:center;margin-bottom:6px}
+.wk span:first-child{color:var(--accent)}
+.grid .t{height:50px;justify-content:flex-end;align-items:flex-end;padding:0 6px 4px 0;font-size:15px}
+.grid .t .n{position:absolute;top:4px;left:6px;font-size:11px;font-weight:700;opacity:.85}
+.grid .t.today{outline:2.5px solid var(--ink);outline-offset:2px}
+.grid .blank{height:50px}
+.links{margin-top:32px;text-align:center}
+.links .pill{display:inline-block}
+.fine{font-size:14px;color:var(--muted);margin:14px 0 0;text-align:center}
+.sc[data-state=bad] .ok,.sc[data-state=old] .ok,.sc[data-state=ok] .bad,.sc[data-state=ok] .old,.sc[data-state=bad] .old,.sc[data-state=old] .bad{display:none}
+.single .teamsbox{display:none}
+@media (max-width:400px){.band .big{font-size:40px}.grid .t{height:44px}}
+</style>
+<script>(function(){var s=localStorage.getItem('lang');var l=s||((navigator.language||'en').toLowerCase().indexOf('ko')===0?'ko':'en');document.documentElement.setAttribute('data-lang',l);window.toggleLang=function(){var n=document.documentElement.getAttribute('data-lang')==='ko'?'en':'ko';document.documentElement.setAttribute('data-lang',n);localStorage.setItem('lang',n)}})()</script>
+<script src="teamlink.js"></script>
+</head>
+<body>
+<nav class="gnav"><div class="in">
+<a class="mark" href="../../index.html">dudulabs</a>
+<a class="app" href="../">내일근무</a>
+<button onclick="toggleLang()"><span lang="en">한국어</span><span lang="ko">English</span></button>
+</div></nav>
+<main>
+<section class="sc" id="sc" data-state="bad">
+<div class="in">
+<div class="ok">
+<p class="eyebrow"><span lang="ko">근무표를 받았어요</span><span lang="en">You received a shift schedule</span></p>
+<h1 id="title"></h1>
+<div class="teamsbox">
+<p class="lead"><span lang="ko">내 조를 골라 주세요</span><span lang="en">Pick your team</span></p>
+<p class="note"><span lang="ko">조 이름이 다르면 근무 모양으로 골라 주세요. 띠는 오늘부터 14일이에요.</span><span lang="en">If team names differ at your workplace, match the pattern. Each strip shows the next 14 days.</span></p>
+<ul class="teams" id="teams"></ul>
+</div>
+<div class="chosen" id="chosen" hidden>
+<div class="t band" id="band"><div class="top" id="bandTop"></div><div class="big" id="bandBig"></div></div>
+<div class="next" id="next"></div>
+<div class="mhead"><button id="prev" aria-label="이전 달">‹</button><h2 id="month"></h2><button id="nextm" aria-label="다음 달">›</button></div>
+<div class="wk"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+<div class="grid" id="grid"></div>
+</div>
+</div>
+<div class="bad">
+<h1><span lang="ko">링크를 읽지 못했어요</span><span lang="en">This link doesn’t look right</span></h1>
+<p class="fine" style="text-align:left"><span lang="ko">보낸 사람에게 다시 받아 주세요.</span><span lang="en">Ask the sender to share it again.</span></p>
+</div>
+<div class="old">
+<h1><span lang="ko">새 버전에서 만든 링크예요</span><span lang="en">This link needs a newer version</span></h1>
+<p class="fine" style="text-align:left"><span lang="ko">앱을 업데이트한 뒤 다시 열어 주세요.</span><span lang="en">Update the app, then open the link again.</span></p>
+</div>
+<div class="links">
+<a class="pill" href="https://apps.apple.com/kr/app/id6840227798"><span lang="ko">App Store에서 받기</span><span lang="en">Get it on the App Store</span></a>
+</div>
+<p class="fine ok"><span lang="ko">앱을 설치한 뒤 받은 링크를 다시 누르면 앱에서 열려요. 내 조를 고르면 근무표가 채워져요.</span><span lang="en">After installing, tap the link you received again. It opens in the app, where you pick your team.</span></p>
+<p class="fine"><span lang="ko">근무 패턴과 기준일만 링크 안에 있어요. 서버로 보내지거나 저장되지 않아요.</span><span lang="en">Only the shift pattern and a start date are in this link. Nothing is sent to or stored on a server.</span></p>
+</div>
+</section>
+</main>
+<footer><div class="in">
+<span>© 2026 dudulabs</span>
+<span><a href="../privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보처리방침</span></a></span>
+</div></footer>
+<script>
+(function(){
+  // 링크 내용은 # 뒤에만 있어 서버로 가지 않는다. 링크에서 온 글은 textContent로만 넣는다.
+  var box = document.getElementById('sc');
+  var r = TeamLink.parse('https://dudulabs-dev.github.io/shiftcal/join/' + location.hash);
+  if (!r.ok) { box.setAttribute('data-state', r.reason === 'unsupported-version' ? 'old' : 'bad'); return; }
+  var link = r.link, WD = ['일','월','화','수','목','금','토'];
+  var now = new Date(), today = TeamLink.ordinal(now.getFullYear(), now.getMonth() + 1, now.getDate());
+  var view = {y: now.getFullYear(), m: now.getMonth() + 1}, team = null;
+  function el(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+  function tile(k, extra){ var e = el('div', 't ' + k.role + (extra ? ' ' + extra : '')); var s = el('span', null, k.symbol); e.appendChild(s); return e; }
+  function fromOrd(o){ var d = new Date(o * 86400000); return {y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate(), wd: d.getUTCDay()}; }
+  function nextOff(t){ for (var i = 1; i < 120; i++){ var k = TeamLink.kindOn(link, t, today + i); if (k.role === 'off') return i; } return null; }
+
+  document.getElementById('title').textContent = link.title;
+  document.title = link.title + ' — 근무표';
+  var list = document.getElementById('teams');
+  for (var t = 1; t <= link.teams; t++) (function(t){
+    var li = el('li'), b = el('button'), row = el('div', 'row'), name = el('span', null, t + '조');
+    if (t === link.sender) { name.appendChild(document.createTextNode(' ')); name.appendChild(el('small', null, '보낸 사람')); }
+    row.appendChild(name); row.appendChild(el('span', 'pick', '고름'));
+    var strip = el('div', 'strip');
+    var label = [];
+    for (var i = 0; i < 14; i++) { var k = TeamLink.kindOn(link, t, today + i); strip.appendChild(tile(k)); if (i < 7) label.push(k.name); }
+    b.setAttribute('aria-label', t + '조, ' + label.join(' '));
+    b.appendChild(row); b.appendChild(strip); li.appendChild(b); list.appendChild(li);
+    b.addEventListener('click', function(){ choose(t); });
+  })(t);
+  if (link.teams === 1) { box.classList.add('single'); choose(1); }
+
+  function choose(t){
+    team = t;
+    Array.prototype.forEach.call(list.children, function(li, i){ li.classList.toggle('on', i + 1 === t); });
+    document.getElementById('chosen').hidden = false;
+    var k0 = TeamLink.kindOn(link, t, today), k1 = TeamLink.kindOn(link, t, today + 1), k2 = TeamLink.kindOn(link, t, today + 2);
+    var band = document.getElementById('band'); band.className = 't band ' + k0.role;
+    var no = nextOff(t);
+    document.getElementById('bandTop').textContent = (link.teams > 1 ? t + '조 · ' : '') + '오늘' + (no ? ' · 다음 휴무 ' + no + '일 뒤' : '');
+    document.getElementById('bandBig').textContent = k0.name;
+    var nx = document.getElementById('next'); nx.textContent = '';
+    [['내일', k1], ['모레', k2]].forEach(function(p){ var s = el('span', null, p[0] + ' '); s.appendChild(el('b', null, p[1].name)); nx.appendChild(s); });
+    render();
+    if (link.teams > 1) document.getElementById('chosen').scrollIntoView({behavior: 'smooth', block: 'start'});
+  }
+  function render(){
+    document.getElementById('month').textContent = view.y + '년 ' + view.m + '월';
+    var g = document.getElementById('grid'); g.textContent = '';
+    var first = TeamLink.ordinal(view.y, view.m, 1), days = new Date(Date.UTC(view.y, view.m, 0)).getUTCDate();
+    for (var b = 0; b < fromOrd(first).wd; b++) g.appendChild(el('div', 'blank'));
+    for (var d = 0; d < days; d++) {
+      var k = TeamLink.kindOn(link, team, first + d), c = tile(k, first + d === today ? 'today' : '');
+      c.insertBefore(el('span', 'n', String(d + 1)), c.firstChild);
+      c.setAttribute('aria-label', view.m + '월 ' + (d + 1) + '일 ' + WD[fromOrd(first + d).wd] + '요일 ' + k.name);
+      g.appendChild(c);
+    }
+  }
+  function move(n){ view.m += n; if (view.m < 1) { view.m = 12; view.y--; } if (view.m > 12) { view.m = 1; view.y++; } render(); }
+  document.getElementById('prev').addEventListener('click', function(){ move(-1); });
+  document.getElementById('nextm').addEventListener('click', function(){ move(1); });
+  box.setAttribute('data-state', 'ok');
+})();
+</script>
+</body>
+</html>

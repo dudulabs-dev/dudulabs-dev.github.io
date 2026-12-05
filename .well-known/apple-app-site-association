@@ -2,12 +2,41 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["V2HU4HJ89B.com.dudulabs.daycount"],
+        "appIDs": [
+          "V2HU4HJ89B.com.dudulabs.daycount"
+        ],
         "components": [
-          { "/": "/daycount/add", "comment": "DayCount shared D-Day link" },
-          { "/": "/daycount/add/*", "comment": "DayCount shared D-Day link" },
-          { "/": "/daycount/design", "comment": "DayCount shared design link" },
-          { "/": "/daycount/design/*", "comment": "DayCount shared design link" }
+          {
+            "/": "/daycount/add",
+            "comment": "DayCount shared D-Day link"
+          },
+          {
+            "/": "/daycount/add/*",
+            "comment": "DayCount shared D-Day link"
+          },
+          {
+            "/": "/daycount/design",
+            "comment": "DayCount shared design link"
+          },
+          {
+            "/": "/daycount/design/*",
+            "comment": "DayCount shared design link"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "V2HU4HJ89B.com.dudulabs.shiftcal"
+        ],
+        "components": [
+          {
+            "/": "/shiftcal/join",
+            "comment": "내일근무 team link"
+          },
+          {
+            "/": "/shiftcal/join/*",
+            "comment": "내일근무 team link"
+          }
         ]
       }
     ]

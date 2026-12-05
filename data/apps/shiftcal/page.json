@@ -1,0 +1,38 @@
+{
+ "bands": [
+  {
+   "id": "today",
+   "title": {"en": "Today and tomorrow first", "ko": "오늘과 내일이 먼저"},
+   "lead": {"en": "The first screen opens with today's shift, then tomorrow and the day after, then the month.", "ko": "앱을 열면 오늘 근무가 맨 위에, 그 아래 내일·모레, 그 아래 달력이 있어요."},
+   "items": [
+    {"title": {"en": "15 rotation patterns", "ko": "교대 패턴 15가지"}, "text": {"en": "Pick a pattern such as 4-team day/night/off, tap where today falls, and the calendar fills itself. Build your own or type a monthly roster too.", "ko": "4조2교대 주야비휴 같은 패턴을 고르고 오늘이 어디쯤인지 누르면 달력이 채워져요. 직접 만들거나 매달 받는 근무표를 입력할 수도 있어요."}},
+    {"title": {"en": "Colour and shape", "ko": "색과 모양"}, "text": {"en": "Each shift has its own colour and pattern (off-duty days are striped), so the month reads at a glance, in dark mode as well.", "ko": "근무마다 색과 무늬가 달라서(비번은 빗금) 한 달이 한눈에 읽혀요. 어두운 화면에서도 같아요."}},
+    {"title": {"en": "Leave and swaps", "ko": "연차·대근·메모"}, "text": {"en": "Mark leave, covers and shift changes on single days, or switch teams from a date on.", "ko": "하루만 연차·대근·근무 변경을 넣고, 조가 바뀌면 그날부터 바꿔요."}}
+   ]
+  },
+  {
+   "id": "widgets",
+   "title": {"en": "On the Home Screen and Lock Screen", "ko": "홈 화면과 잠금화면에"},
+   "lead": {"en": "Widgets show today's shift, days until your next day off, and the next two weeks.", "ko": "오늘 근무, 휴무까지 남은 날, 앞으로 2주를 위젯으로 보여 줘요."},
+   "items": [
+    {"title": {"en": "Home Screen", "ko": "홈 화면"}, "text": {"en": "Small, medium and large widgets. They change at midnight on their own.", "ko": "작은·중간·큰 위젯. 자정이 지나면 알아서 다음 날로 넘어가요."}},
+    {"title": {"en": "Lock Screen", "ko": "잠금화면"}, "text": {"en": "Today's shift above the clock, in a circle or as a week strip.", "ko": "시계 위 한 줄, 원형, 일주일 띠로 오늘 근무를 보여 줘요."}}
+   ]
+  },
+  {
+   "id": "share",
+   "title": {"en": "One link for the whole team", "ko": "조원에게 링크 하나로"},
+   "lead": {"en": "Send your pattern as a link. Each person picks their own team and their calendar is filled in.", "ko": "패턴을 링크로 보내면, 받은 사람은 자기 조만 고르면 근무표가 채워져요."},
+   "items": [
+    {"title": {"en": "No sign-up", "ko": "가입 없이"}, "text": {"en": "The pattern lives in the link itself. There is no account and no server.", "ko": "패턴은 링크 안에만 들어 있어요. 계정도 서버도 없어요."}},
+    {"title": {"en": "Works without the app", "ko": "앱이 없어도"}, "text": {"en": "Without the app installed, the link opens a page that shows the shift calendar for the team you pick.", "ko": "앱이 없으면 링크가 웹 페이지로 열려 고른 조의 근무 달력을 보여 줘요."}}
+   ]
+  }
+ ],
+ "faq": [
+  {"q": {"en": "What is inside a team link?", "ko": "조 링크에는 무엇이 들어가나요?"}, "a": {"en": "Only the shift pattern, a start date, the number of teams, the sender's team number and shift names. No names of people, leave or notes. The data sits after the # in the link, so it is not sent to the web server.", "ko": "근무 패턴, 기준일, 조 수, 보낸 사람의 조 번호, 근무 이름만 들어가요. 사람 이름, 연차, 메모는 들어가지 않아요. 내용은 링크의 # 뒤에 있어서 웹 서버로 전송되지 않아요."}},
+  {"q": {"en": "Will opening a link replace my schedule?", "ko": "링크를 열면 내 근무표가 바뀌나요?"}, "a": {"en": "Only if you confirm. It then applies from today; past days, leave, covers and notes stay as they are.", "ko": "확인을 누를 때만 바뀌어요. 바뀌어도 오늘부터 적용되고, 지난 날짜와 연차·대근·메모는 그대로예요."}},
+  {"q": {"en": "My pattern is not in the list.", "ko": "우리 회사 패턴이 목록에 없어요."}, "a": {"en": "Use 'Build your own' to tap in a cycle of 2 to 60 days, or type a monthly roster day by day.", "ko": "'직접 만들기'로 2~60일 주기를 하루씩 눌러 만들거나, 매달 받는 근무표를 날짜마다 입력할 수 있어요."}},
+  {"q": {"en": "Is my schedule backed up?", "ko": "근무표는 백업되나요?"}, "a": {"en": "It is saved on your iPhone and, when you are signed in to iCloud, copied automatically to your own iCloud. On a new iPhone the app offers to bring it back.", "ko": "아이폰에 저장되고, iCloud에 로그인돼 있으면 내 iCloud에 자동으로 한 벌 복사돼요. 새 아이폰에서는 불러올지 물어봐요."}}
+ ]
+}
