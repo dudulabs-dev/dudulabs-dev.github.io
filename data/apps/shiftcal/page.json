@@ -25,7 +25,8 @@
    "lead": {"en": "Send your pattern as a link. Each person picks their own team and their calendar is filled in.", "ko": "패턴을 링크로 보내면, 받은 사람은 자기 조만 고르면 근무표가 채워져요."},
    "items": [
     {"title": {"en": "No sign-up", "ko": "가입 없이"}, "text": {"en": "The pattern lives in the link itself. There is no account and no server.", "ko": "패턴은 링크 안에만 들어 있어요. 계정도 서버도 없어요."}},
-    {"title": {"en": "Works without the app", "ko": "앱이 없어도"}, "text": {"en": "Without the app installed, the link opens a page that shows the shift calendar for the team you pick.", "ko": "앱이 없으면 링크가 웹 페이지로 열려 고른 조의 근무 달력을 보여 줘요."}}
+    {"title": {"en": "Works without the app", "ko": "앱이 없어도"}, "text": {"en": "Without the app installed, the link opens a page that shows the shift calendar for the team you pick.", "ko": "앱이 없으면 링크가 웹 페이지로 열려 고른 조의 근무 달력을 보여 줘요."}},
+    {"title": {"en": "Together", "ko": "함께 보기"}, "text": {"en": "Add a partner's or colleague's link to see their shifts on your calendar and the days you are both off. No sign-in.", "ko": "가족이나 동료의 링크를 함께 보기로 추가하면 내 달력에 그 사람 근무와 둘 다 쉬는 날이 같이 보여요. 로그인 없이요."}}
    ]
   }
  ],
