@@ -38,6 +38,21 @@
             "comment": "내일근무 team link"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "V2HU4HJ89B.com.dudulabs.dadready"
+        ],
+        "components": [
+          {
+            "/": "/dadready/link",
+            "comment": "뎃레디 partner link"
+          },
+          {
+            "/": "/dadready/link/*",
+            "comment": "뎃레디 partner link"
+          }
+        ]
       }
     ]
   }

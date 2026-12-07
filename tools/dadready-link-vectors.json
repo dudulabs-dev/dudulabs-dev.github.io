@@ -1,0 +1,91 @@
+{
+  "today": "2027-03-10",
+  "valid": [
+    {
+      "json": "{\"l\":\"2027-03-01\",\"c\":28}",
+      "url": "https://dudulabs-dev.github.io/dadready/link/#1.eyJsIjoiMjAyNy0wMy0wMSIsImMiOjI4fQ"
+    },
+    {
+      "json": "{\"l\":\"2027-03-01\",\"c\":35}",
+      "url": "https://dudulabs-dev.github.io/dadready/link/#1.eyJsIjoiMjAyNy0wMy0wMSIsImMiOjM1fQ"
+    },
+    {
+      "json": "{\"l\":\"2027-02-20\"}",
+      "url": "https://dudulabs-dev.github.io/dadready/link/#1.eyJsIjoiMjAyNy0wMi0yMCJ9"
+    },
+    {
+      "json": "{\"e\":\"2027-11-20\"}",
+      "url": "https://dudulabs-dev.github.io/dadready/link/#1.eyJlIjoiMjAyNy0xMS0yMCJ9"
+    },
+    {
+      "json": "{\"l\":\"2027-03-01\",\"c\":30,\"e\":\"2027-12-06\"}",
+      "url": "https://dudulabs-dev.github.io/dadready/link/#1.eyJsIjoiMjAyNy0wMy0wMSIsImMiOjMwLCJlIjoiMjAyNy0xMi0wNiJ9"
+    }
+  ],
+  "reject": [
+    {
+      "text": "그냥 글",
+      "reason": "notALink"
+    },
+    {
+      "text": "https://example.com/dadready/link/#1.e30",
+      "reason": "wrongHost"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/",
+      "reason": "noPayload"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#2.eyJsIjoiMjAyNy0wMy0wMSJ9",
+      "reason": "badVersion"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.@@@",
+      "reason": "badEncoding"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.bm90IGpzb24",
+      "reason": "badJSON"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.eyJsIjoiMjAyNy0wMy0wMSIsIngiOjF9",
+      "reason": "unknownKey"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.e30",
+      "reason": "empty"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.eyJjIjoyOH0",
+      "reason": "empty"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.eyJsIjoiMjAyNy0wMi0zMCJ9",
+      "reason": "badDate"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.eyJsIjoiMjAyNy0wMy0wMSIsImMiOjI4LjV9",
+      "reason": "badCycle"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.eyJsIjoiMjAyNy0wMy0wMSIsImMiOnRydWV9",
+      "reason": "badCycle"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.eyJsIjoiMjAyNy0wMy0wMSIsImMiOiIyOCJ9",
+      "reason": "badCycle"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.eyJsIjoiMjAyNy0wMy0wMSIsImMiOjIwfQ",
+      "reason": "badCycle"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.eyJsIjoiMjAyNy0wMy0yMCJ9",
+      "reason": "outOfRange"
+    },
+    {
+      "text": "https://dudulabs-dev.github.io/dadready/link/#1.eyJlIjoiMjAyOS0wMS0wMSJ9",
+      "reason": "outOfRange"
+    }
+  ]
+}
