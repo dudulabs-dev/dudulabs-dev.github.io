@@ -181,7 +181,7 @@
   },
   {
    "slug": "shiftcal",
-   "status": "soon",
+   "status": "live",
    "featured": false,
    "name": {
     "en": "내일근무",
@@ -221,7 +221,14 @@
     "en": "collects no data",
     "ko": "수집하는 정보 없음"
    },
-   "releases": []
+   "releases": [
+    {
+     "version": "1.0",
+     "date": "2026-12-07",
+     "en": "First release.",
+     "ko": "첫 출시."
+    }
+   ]
   }
  ]
 }
