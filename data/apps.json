@@ -57,6 +57,12 @@
    },
    "releases": [
     {
+     "version": "1.9.3",
+     "date": "2026-12-06",
+     "en": "Countdowns back up to iCloud automatically. Every decoration is free for earlier users. Fixed countdowns that stopped showing.",
+     "ko": "디데이 iCloud 자동 백업, 기존 사용자 꾸미기 전부 무료, 디데이가 안 보이던 문제 수정."
+    },
+    {
      "version": "1.7.1",
      "date": "2026-11-27",
      "en": "Cleaner edges on stickers cut out of photos.",
