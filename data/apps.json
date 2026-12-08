@@ -44,8 +44,8 @@
    },
    "tone": "parch",
    "privacy_summary": {
-    "en": "collects no data",
-    "ko": "수집하는 정보 없음"
+    "en": "the developer collects no data; optional ads by Google AdMob",
+    "ko": "개발자는 수집하지 않음, 선택형 광고는 Google AdMob"
    },
    "hero_number": {
     "kind": "dday",
@@ -248,8 +248,8 @@
    },
    "tone": "parch",
    "privacy_summary": {
-    "en": "collects no data",
-    "ko": "수집하는 정보 없음"
+    "en": "the developer collects no data; optional ads by Google AdMob",
+    "ko": "개발자는 수집하지 않음, 선택형 광고는 Google AdMob"
    },
    "releases": [
     {
