@@ -13,9 +13,9 @@
     "en": "Keep remembering big days too late? The count sits on your Home Screen.",
     "ko": "중요한 날을 늘 지나고 나서 떠올린다면, 남은 날을 홈 화면에 띄워 두세요."
    },
-   "headline": {
-    "en": "That {hero} lives on my Home Screen.",
-    "ko": "{hero}은 홈 화면에 살아요."
+   "hero_line": {
+    "en": "Christmas is {days:12-25} days away.",
+    "ko": "크리스마스까지 {days:12-25}일."
    },
    "tagline": {
     "en": "Countdown widgets for the days that matter.",
@@ -46,14 +46,6 @@
    "privacy_summary": {
     "en": "the developer collects no data; optional ads by Google AdMob",
     "ko": "개발자는 수집하지 않음, 선택형 광고는 Google AdMob"
-   },
-   "hero_number": {
-    "kind": "dday",
-    "date": "12-25",
-    "label": {
-     "en": "days until Christmas",
-     "ko": "크리스마스까지"
-    }
    },
    "releases": [
     {
@@ -142,6 +134,10 @@
     "en": "Can't remember what you lifted last time? It tells you what to lift today.",
     "ko": "헬스장에서 지난번 몇 kg 들었는지 기억이 안 난다면, 오늘 들 무게를 정해 줘요."
    },
+   "hero_line": {
+    "en": "Next bench press: 72.5 kg.",
+    "ko": "다음 벤치프레스는 72.5kg."
+   },
    "tagline": {
     "en": "A gym log that tells you what to lift next.",
     "ko": "다음에 몇 kg 들지 알려주는 운동 기록."
@@ -171,16 +167,6 @@
    "privacy_summary": {
     "en": "collects no data",
     "ko": "수집하는 정보 없음"
-   },
-   "hero_number": {
-    "kind": "value",
-    "value": 72.5,
-    "decimals": 1,
-    "unit": "kg",
-    "label": {
-     "en": "my next bench press",
-     "ko": "다음 벤치프레스"
-    }
    },
    "releases": [
     {
@@ -220,6 +206,10 @@
    "why": {
     "en": "Work rotating shifts? Today's and tomorrow's shift are the first thing you see, on the Home Screen too.",
     "ko": "교대근무라면, 오늘과 내일 근무가 앱과 홈 화면에서 가장 먼저 보여요."
+   },
+   "hero_line": {
+    "en": "",
+    "ko": "내일은 야간 근무."
    },
    "tagline": {
     "en": "A shift calendar for rotating schedules. Korean only.",

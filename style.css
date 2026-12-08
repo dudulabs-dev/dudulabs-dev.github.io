@@ -79,3 +79,37 @@ html[data-lang=en] [lang=ko]:not(html),html[data-lang=ko] [lang=en]:not(html){di
  .band h2{font-size:30px}.band.noimg.small h2{font-size:28px}.band .lead{font-size:19px}
  .band .pic{height:400px}.band .pic img{width:240px}
 }
+/* v2 detail pages: hero (name, why line, buttons, one phone), 3 bands, then folded lists */
+.detail{word-break:keep-all;overflow-wrap:break-word}
+.dhero{background:var(--parch);padding:80px 22px 0;overflow:hidden}
+.dhero .wrap{max-width:980px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:64px;align-items:center}
+.dhero .copy{padding-bottom:80px}
+.dhero h1{font-size:56px;font-weight:600;line-height:1.07;letter-spacing:-.03em}
+.dhero .why{font-size:24px;line-height:1.3;margin-top:14px;max-width:520px}
+.dhero .tag{font-size:17px;color:var(--muted);margin-top:10px}
+.dhero .links,.links.left{justify-content:flex-start}
+.dhero .links{margin-top:26px}
+.dhero .pic{height:600px;align-self:end;padding-top:20px}
+.dhero .pic img{display:block;width:300px;height:auto;filter:drop-shadow(0 20px 50px rgba(0,0,0,.16))}
+.soon{font-size:14px;color:var(--muted)}
+.fold{margin-top:24px}
+.fold summary>span{display:flex;flex-direction:column}
+.fold summary small{font-size:15px;font-weight:400;color:var(--muted);margin-top:2px}
+.fold .items{list-style:none;margin-top:10px}
+.fold .items li{padding:6px 0;color:var(--muted)}.fold .items b{color:var(--ink);font-weight:600;margin-right:4px}
+.fold .rel ol{list-style:none;margin-top:10px}
+.fold .rel li{display:grid;grid-template-columns:56px 1fr auto;gap:14px;padding:8px 0;align-items:baseline;color:var(--muted)}
+.fold .rel .v{font-weight:600;color:var(--ink)}.fold .rel time{font-size:14px;font-variant-numeric:tabular-nums}
+.fold .more-q>summary{color:var(--action);font-weight:400}
+.fold .more-q>summary:after{color:var(--action)}
+.fold .more-q details:first-of-type{margin-top:16px}
+.fold .more-q details:last-of-type{border-bottom:0;padding-bottom:0}
+.support p{margin-top:12px;color:var(--muted)}.support .links{margin-top:12px;gap:22px}
+@media (max-width:734px){
+ .dhero{padding:48px 22px 0}
+ .dhero .wrap{grid-template-columns:minmax(0,1fr)}
+ .dhero .copy{padding-bottom:36px}
+ .dhero h1{font-size:40px}.dhero .why{font-size:21px}
+ .dhero .pic{height:380px;display:flex;justify-content:center;padding-top:0}.dhero .pic img{width:240px}
+ .fold .rel li{grid-template-columns:44px 1fr;gap:10px}.fold .rel time{grid-column:2}
+}
