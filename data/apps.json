@@ -63,6 +63,30 @@
      "ko": "디데이 iCloud 자동 백업, 기존 사용자 꾸미기 전부 무료, 디데이가 안 보이던 문제 수정."
     },
     {
+     "version": "1.9.2",
+     "date": "2026-12",
+     "en": "Quick templates: a Christmas countdown and “Days since”. Travel, Birthday and Wedding come first.",
+     "ko": "빠른 템플릿: 크리스마스 카운트다운과 '며칠째' 세기. 여행·생일·결혼 템플릿을 맨 앞으로."
+    },
+    {
+     "version": "1.9.1",
+     "date": "2026-12",
+     "en": "Easier-to-read text on photo cards, recover earlier records in Settings > Backup, solar dates for lunar countdowns, faster backup files.",
+     "ko": "사진 카드 작은 글씨를 더 읽기 쉽게, 설정 > 백업에서 이전 기록 되살리기, 음력 디데이에 양력 날짜 표시, 백업 파일 더 빠르게."
+    },
+    {
+     "version": "1.9",
+     "date": "2026-12",
+     "en": "Lock Screen widgets, list widgets (4 or 8 rows), widgets that change right at midnight, four widget styles.",
+     "ko": "잠금화면 위젯, 목록 위젯(중간 4줄·큰 8줄), 자정에 바로 바뀌는 위젯, 위젯 스타일 4가지."
+    },
+    {
+     "version": "1.8",
+     "date": "2026-11",
+     "en": "Calendar view on Home. 7 new effects, 5 fonts and 14 templates.",
+     "ko": "홈에서 달력으로 보기. 새 효과 7개, 글꼴 5종, 템플릿 14개."
+    },
+    {
      "version": "1.7.1",
      "date": "2026-11-27",
      "en": "Cleaner edges on stickers cut out of photos.",
