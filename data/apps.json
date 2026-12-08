@@ -259,6 +259,50 @@
      "ko": "첫 출시."
     }
    ]
+  },
+  {
+   "slug": "dadready",
+   "status": "soon",
+   "featured": false,
+   "name": {
+    "en": "DadReady",
+    "ko": "뎃레디"
+   },
+   "why": {
+    "en": "Expecting a baby in Korea? The leave and benefit deadlines a dad has to catch show up on his Home Screen, without opening the app.",
+    "ko": "아빠가 챙겨야 할 휴가·지원금 신청 마감이, 앱을 열지 않아도 홈 화면과 알림으로 보여요."
+   },
+   "tagline": {
+    "en": "Leave and benefit deadlines for dads-to-be in Korea. Korean only.",
+    "ko": "받을 수 있는 돈과 신청 마감, 놓치지 않게."
+   },
+   "platform": {
+    "en": "iPhone",
+    "ko": "iPhone"
+   },
+   "appstore_id": "6843658154",
+   "icon": "assets/apps/dadready.png",
+   "shot": {
+    "en": "assets/shots/dr-today-en.png",
+    "ko": "assets/shots/dr-today-ko.png",
+    "alt": {
+     "en": "Today: one task and the nearest deadline",
+     "ko": "오늘 할 일 하나와 가장 가까운 마감"
+    }
+   },
+   "hero_shot": {
+    "name": "hero-dr-widgets",
+    "alt": {
+     "en": "DadReady widgets on the Home Screen",
+     "ko": "홈 화면의 뎃레디 위젯"
+    }
+   },
+   "tone": "parch",
+   "privacy_summary": {
+    "en": "collects no data",
+    "ko": "수집하는 정보 없음"
+   },
+   "releases": []
   }
  ]
 }

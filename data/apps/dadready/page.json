@@ -1,0 +1,245 @@
+{
+ "bands": [
+  {
+   "id": "today",
+   "title": {
+    "en": "One task, one deadline",
+    "ko": "할 일 하나, 마감 하나"
+   },
+   "lead": {
+    "en": "Open the app and you see one thing to do now and the nearest deadline you would lose money by missing.",
+    "ko": "앱을 열면 지금 할 일 하나와 놓치면 손해인 가장 가까운 마감 하나가 보여요."
+   },
+   "img": {
+    "name": "dr-today",
+    "alt": {
+     "en": "Today screen with a task and a deadline",
+     "ko": "할 일과 마감이 보이는 오늘 화면"
+    },
+    "h": 1304
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Week by week",
+      "ko": "주차별 할 일"
+     },
+     "text": {
+      "en": "From twelve weeks before trying through the weeks after the birth, one or two things for the dad each week. Tap Done and the next one comes up.",
+      "ko": "임신 준비 12주부터 출산 후까지, 주마다 아빠가 할 일 한두 개. '했어요'를 누르면 다음 할 일이 올라와요."
+     }
+    },
+    {
+     "title": {
+      "en": "This week for her",
+      "ko": "이번 주 아내 몸과 병원"
+     },
+     "text": {
+      "en": "One line on what is happening this week and which check-up is due, under More.",
+      "ko": "이번 주 몸의 변화와 병원 일정 한 줄을 '더 보기'에 담았어요."
+     }
+    }
+   ]
+  },
+  {
+   "id": "deadlines",
+   "title": {
+    "en": "Benefits and deadlines, by date",
+    "ko": "제도와 마감을 날짜순으로"
+   },
+   "lead": {
+    "en": "Enter the due date and the app works out the application windows for spouse maternity leave, parental pay, the first-meeting voucher and more.",
+    "ko": "출산 예정일 하나로 배우자 출산휴가, 부모급여, 첫만남이용권 같은 신청 기한을 계산해요."
+   },
+   "img": {
+    "name": "dr-deadlines",
+    "alt": {
+     "en": "Deadlines list with days left",
+     "ko": "남은 날짜가 보이는 마감 목록"
+    },
+    "h": 1304
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Days left and one line",
+      "ko": "남은 날짜와 한 줄"
+     },
+     "text": {
+      "en": "Each deadline shows the days left, what is at stake in one line and a link to the official application page.",
+      "ko": "마감마다 남은 날짜, 놓치면 무엇을 잃는지 한 줄, 공식 신청 페이지 링크가 있어요."
+     }
+    },
+    {
+     "title": {
+      "en": "Sources and dates",
+      "ko": "출처와 확인한 날짜"
+     },
+     "text": {
+      "en": "Every rule cites a government or public source and the date it was last checked.",
+      "ko": "제도마다 정부·공공기관 출처와 마지막으로 확인한 날짜를 붙였어요."
+     }
+    },
+    {
+     "title": {
+      "en": "When the rules change",
+      "ko": "제도가 바뀌면"
+     },
+     "text": {
+      "en": "The app downloads an updated rules file, so changes arrive without an app update.",
+      "ko": "앱 업데이트 없이 제도 정보 파일만 새로 받아 반영해요."
+     }
+    }
+   ]
+  },
+  {
+   "id": "widgets",
+   "title": {
+    "en": "Seen without opening the app",
+    "ko": "앱을 열지 않아도"
+   },
+   "lead": {
+    "en": "You do not have to open it often: the nearest deadline sits on the Home Screen and Lock Screen.",
+    "ko": "자주 열지 않아도 되게, 가장 가까운 마감을 홈 화면과 잠금화면에 띄워 둬요."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Home Screen",
+      "ko": "홈 화면 위젯"
+     },
+     "text": {
+      "en": "Small and medium widgets show the days left. The character on the widget looks more anxious as the deadline gets closer.",
+      "ko": "작은·중간 위젯에 남은 날짜가 보이고, 마감이 다가올수록 위젯 속 캐릭터 표정이 바뀌어요."
+     }
+    },
+    {
+     "title": {
+      "en": "Lock Screen",
+      "ko": "잠금화면"
+     },
+     "text": {
+      "en": "The days left and the deadline name under the clock.",
+      "ko": "시계 아래에 남은 날짜와 마감 이름이 보여요."
+     }
+    },
+    {
+     "title": {
+      "en": "Reminders",
+      "ko": "알림"
+     },
+     "text": {
+      "en": "A reminder in the morning seven days and one day before each deadline.",
+      "ko": "마감 7일 전과 하루 전 아침에 알림이 와요."
+     }
+    }
+   ]
+  },
+  {
+   "id": "roadmap",
+   "title": {
+    "en": "Nineteen steps, from trying to after the birth",
+    "ko": "준비부터 출생 후까지 19단계"
+   },
+   "lead": {
+    "en": "Tasks are grouped into steps, and the current step is marked with a yellow number.",
+    "ko": "할 일이 단계마다 묶여 있고, 지금 단계는 노란 번호로 보여요."
+   },
+   "img": {
+    "name": "dr-roadmap",
+    "alt": {
+     "en": "Roadmap with numbered steps",
+     "ko": "번호가 붙은 단계 로드맵"
+    },
+    "h": 1304
+   },
+   "items": [
+    {
+     "title": {
+      "en": "Things to learn and to buy",
+      "ko": "공부와 준비물"
+     },
+     "text": {
+      "en": "Checklists for each stage: what to read up on and what to get ready.",
+      "ko": "시기별로 아빠가 알아 둘 것과 챙길 물건을 체크리스트로."
+     }
+    }
+   ]
+  },
+  {
+   "id": "link",
+   "title": {
+    "en": "A date link from her",
+    "ko": "아내가 보내는 날짜 링크"
+   },
+   "lead": {
+    "en": "She makes a link with the due date or her cycle and sends it. Tap it and the date goes straight into his app.",
+    "ko": "아내가 예정일이나 생리 주기로 링크를 만들어 보내면, 남편이 누르는 순간 앱에 날짜가 들어가요."
+   },
+   "items": [
+    {
+     "title": {
+      "en": "No sign-up",
+      "ko": "가입 없이"
+     },
+     "text": {
+      "en": "The date lives only inside the link. There is no account and no server.",
+      "ko": "날짜는 링크 안에만 들어 있어요. 계정도 서버도 없어요."
+     }
+    },
+    {
+     "title": {
+      "en": "Without the app",
+      "ko": "앱이 없으면"
+     },
+     "text": {
+      "en": "The link opens a web page that shows the date and a way to get the app.",
+      "ko": "링크가 웹 페이지로 열려 날짜와 앱 받는 곳을 보여 줘요."
+     }
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": {
+    "en": "Is this medical advice?",
+    "ko": "의료 정보를 믿어도 되나요?"
+   },
+   "a": {
+    "en": "No. The app is not a medical device and gives general information with a source for each item. It does not replace a diagnosis or treatment; talk to a doctor about health decisions. Check the official notice for eligibility and amounts before applying.",
+    "ko": "이 앱은 의료기기가 아니며, 출처를 붙인 일반 정보를 알려 줘요. 진단·치료를 대신하지 않으니 건강에 관한 결정은 의사와 상의하세요. 지원 제도의 대상·금액은 신청 전에 공식 안내에서 확인하세요."
+   }
+  },
+  {
+   "q": {
+    "en": "What is inside a date link?",
+    "ko": "날짜 링크에는 무엇이 들어가나요?"
+   },
+   "a": {
+    "en": "Only the dates: the start of the last period and the cycle length, or the due date. The data sits after the # in the link, so it is not sent to the web server.",
+    "ko": "날짜만 들어가요. 마지막 생리 시작일과 주기, 또는 출산 예정일이에요. 내용은 링크의 # 뒤에 있어서 웹 서버로 전송되지 않아요."
+   }
+  },
+  {
+   "q": {
+    "en": "Where are my dates kept?",
+    "ko": "입력한 날짜는 어디에 저장되나요?"
+   },
+   "a": {
+    "en": "Only on this iPhone, in a file the app shares with its widgets. It is not synced to iCloud, so on a new iPhone you enter the date again or open her link again.",
+    "ko": "이 아이폰에만, 앱과 위젯이 함께 쓰는 파일에 저장돼요. iCloud로 동기화하지 않아서 새 아이폰에서는 날짜를 다시 넣거나 아내 링크를 다시 열면 돼요."
+   }
+  },
+  {
+   "q": {
+    "en": "Does it work outside Korea?",
+    "ko": "해외에서도 쓸 수 있나요?"
+   },
+   "a": {
+    "en": "The deadlines follow Korean programmes and the app is in Korean only.",
+    "ko": "마감은 한국 제도 기준이고, 앱은 한국어로만 나와요."
+   }
+  }
+ ]
+}
