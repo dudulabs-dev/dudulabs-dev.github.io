@@ -7,7 +7,6 @@ Sources
   data/apps.json                  every app on the site (order = home page order). One entry per app.
   data/apps/<slug>/page.json      detail page content: bands (themes) and FAQ
   data/apps/<slug>/privacy.html   privacy policy body (EN, <hr>, KO)
-  data/apps/<slug>/home.html      optional: custom demo block for the featured app on the home page
   data/site/privacy.html          studio privacy policy body; {{APP_POLICIES_EN/KO}} is filled from apps.json
   data/apps/_template/            copy this folder to start a new app
 
@@ -18,6 +17,7 @@ RULES (see DESIGN.md)
 - URLs are /<slug>/ and /<slug>/privacy.html. Never rename a slug that is already on the App Store
   (support and privacy URLs are registered there).
 """
+import datetime
 import html
 import json
 import sys
@@ -99,111 +99,85 @@ def get_links(app, root, more=True, big=False):
 
 
 STATUS_WORD = {"beta": ("Beta", "베타"), "soon": ("Coming soon", "출시 예정")}
+CORE_BANDS = 3   # detail page: this many bands are shown in full, the rest fold into "More features"
+FAQ_OPEN = 5     # detail page: this many questions are listed, the rest fold into "More questions"
+HERO_LINES = 3   # home hero: at most this many lines
+
+
+def phone_pair(img_en, img_ko, alt, cls="phone"):
+    return (f'<div class="{cls}"><img lang="en" src="{img_en}" alt="{attr(alt["en"])}" loading="lazy" decoding="async">'
+            f'<img lang="ko" src="{img_ko}" alt="{attr(alt["ko"])}" loading="lazy" decoding="async"></div>')
 
 
 # ---------------------------------------------------------------- home
-def hero_numbers(apps):
-    picks = [a for a in apps if a.get("hero_number")][:2]
-    nums = ""
-    for a in picks:
-        h = a["hero_number"]
-        if h["kind"] == "dday":
-            big = f'D-<span class="n" data-dday-n="{h["date"]}">0</span>'
-            sub = f'<span class="tick" data-tick="{h["date"]}"></span>'
-        else:
-            big = f'<span class="n" data-roll="{h["value"]}" data-decimals="{h.get("decimals", 0)}">0</span><small>{esc(h.get("unit", ""))}</small>'
-            sub = ""
-        nums += (f'<a class="num" href="#app-{a["slug"]}"><span class="big">{big}</span>'
-                 f'<span class="what">{T(h["label"])}</span>{sub}'
-                 f'<span class="from">{T("from " + a["name"]["en"], a["name"]["ko"] + "에서")}</span></a>\n')
-    if len(picks) == 2:
-        kicker = T("Two numbers I check every day.", "매일 들여다보는 숫자가 두 개 있어요.")
-        sub = T("So I made an app for each. One person builds them, and uses them every day.", "그래서 앱을 하나씩 만들었어요. 혼자 만들고, 매일 씁니다.")
-    else:
-        kicker = T("A number I check every day.", "매일 들여다보는 숫자가 있어요.")
-        sub = T("So I made an app for it. One person builds them, and uses them every day.", "그래서 앱으로 만들었어요. 혼자 만들고, 매일 씁니다.")
-    live = [a for a in apps if a.get("status", "live") == "live"]
-    updates = sum(1 for a in live for r in a.get("releases", []) if r["version"] not in ("1.0", "1.0.0"))
-    count = T(f"{len(live)} apps on the App Store · {updates} updates since the first release",
-              f"App Store에 앱 {len(live)}개 · 첫 출시 이후 업데이트 {updates}번")
+def days_until(spec):
+    """Build-time fallback for the number home.js keeps current. "12-25" = next occurrence, "2027-03-01" = fixed."""
+    t = datetime.date.today()
+    p = [int(x) for x in spec.split("-")]
+    if len(p) == 3:
+        return (datetime.date(*p) - t).days
+    d = datetime.date(t.year, p[0], p[1])
+    if d < t:
+        d = datetime.date(t.year + 1, p[0], p[1])
+    return (d - t).days
+
+
+def fill_line(text):
+    """{days:12-25} -> a number of days the browser keeps current (assets/home.js)."""
+    out = esc(text)
+    while "{days:" in out:
+        i = out.index("{days:")
+        j = out.index("}", i)
+        spec = out[i + 6:j]
+        out = out[:i] + f'<span class="js-days" data-days="{spec}">{days_until(spec)}</span>' + out[j + 1:]
+    return out
+
+
+def hero(apps):
+    """What the apps remember for me, one line each. Each line links to its app below."""
+    # A line left empty in one language (e.g. a Korean-only app) is shown only in the other.
+    lines = ""
+    for l in ("en", "ko"):
+        picks = [a for a in apps if a.get("hero_line", {}).get(l) and a.get("status", "live") == "live"][:HERO_LINES]
+        lines += "".join(
+            f'<li lang="{l}"><a href="#app-{a["slug"]}"><span class="say">{fill_line(a["hero_line"][l])}</span>'
+            f'<span class="who">{esc(a["name"][l])}</span></a></li>' for a in picks)
     return f"""<section class="hero">
-<p class="hero-kicker">{kicker}</p>
-<div class="nums">
-{nums}</div>
-<p class="hero-sub">{sub}</p>
-<p class="hero-count">{count}</p>
-<a class="scroll-cue" href="#apps">{T("Where the numbers come from", "이 숫자들이 어디서 왔는지")}<i aria-hidden="true">↓</i></a>
+<div class="hero-in">
+<ul class="lines">{lines}</ul>
+<p class="hero-sub">{T("Small iPhone apps that remember these for you. Made, and used every day, by one person.", "이런 걸 대신 기억해 주는 아이폰 앱을 혼자 만들고, 매일 씁니다.")}</p>
+</div>
 </section>
 """
 
 
-def headline(app):
-    h = app.get("headline")
-    if not h:
-        return f'<h2>{T(app["tagline"])}</h2>', ""
-    hn = app.get("hero_number", {})
-    live = f'<span class="js-dday" data-dday="{hn["date"]}">D</span>' if hn.get("kind") == "dday" else ""
-    parts = {k: esc(h[k]).replace("{hero}", live) for k in ("en", "ko")}
-    return f'<h2><span lang="en">{parts["en"]}</span><span lang="ko">{parts["ko"]}</span></h2>', f'<p class="tag">{T(app["tagline"])}</p>'
-
-
-def releases_block(app, n=5):
-    rs = app.get("releases", [])
-    if not rs:
-        return ""
-    rows = "".join(
-        f'<li><span class="v">{esc(r["version"])}</span><span class="t">{T(r["en"], r["ko"])}</span><time>{fmt_date(r["date"])}</time></li>'
-        for r in rs[:n])
-    ups = sum(1 for r in rs if r["version"] not in ("1.0", "1.0.0"))
-    title = T(f"{ups} updates since the first release", f"첫 출시 이후 업데이트 {ups}번") if ups else T("What's new", "새 소식")
-    return f'<div class="rel"><h3>{title}</h3><ol>{rows}</ol></div>'
-
-
 def featured_section(app):
-    tone = app.get("tone", "parch")
-    h2, tag = headline(app)
-    custom = DATA / "apps" / app["slug"] / "home.html"
-    if custom.exists():
-        stage = custom.read_text(encoding="utf-8")
-    else:
-        hs = app["hero_shot"]
-        stage = (f'<div class="stage"><figure class="phone-col"><div class="phone shot">'
-                 f'<img lang="en" src="assets/features/{hs["name"]}-en.webp" alt="{attr(hs["alt"]["en"])}" loading="lazy">'
-                 f'<img lang="ko" src="assets/features/{hs["name"]}-ko.webp" alt="{attr(hs["alt"]["ko"])}" loading="lazy"></div></figure>'
-                 f'<figure class="phone-col"><div class="phone shot">'
-                 f'<img lang="en" src="{app["shot"]["en"]}" alt="{attr(app["shot"]["alt"]["en"])}" loading="lazy">'
-                 f'<img lang="ko" src="{app["shot"]["ko"]}" alt="{attr(app["shot"]["alt"]["ko"])}" loading="lazy"></div></figure></div>')
-    return f"""<section class="act {tone}" id="app-{app["slug"]}">
-<header class="act-head">
-<p class="eyebrow">{T(app["name"])}</p>
+    hs = app["hero_shot"]
+    return f"""<section class="feat" id="app-{app["slug"]}">
+<div class="feat-in">
+<div class="feat-copy reveal">
+<h2>{T(app["name"])}</h2>
 <p class="why">{T(app["why"])}</p>
-{h2}
-{tag}
+<p class="tag">{T(app["tagline"])}</p>
 {get_links(app, "")}
-</header>
-<div class="reveal">
-{stage}
 </div>
-{releases_block(app)}
+<div class="feat-pic">{phone_pair(f'assets/features/{hs["name"]}-en.webp', f'assets/features/{hs["name"]}-ko.webp', hs["alt"])}</div>
+</div>
 </section>
 """
 
 
 def card(app):
+    """Every other app: the same card. Whole card links to the app page; status is one small word."""
     s = app.get("status", "live")
-    last = (app.get("releases") or [None])[0]
-    meta = [T(app.get("platform", {"en": "iPhone", "ko": "iPhone"}))]
-    if s in STATUS_WORD:
-        meta.append(T(*STATUS_WORD[s]))
-    elif last:
-        meta.append(T(f'Updated {last["version"]} · {fmt_date(last["date"])}', f'업데이트 {last["version"]} · {fmt_date(last["date"])}'))
     sh = app["shot"]
     href = f'{app["slug"]}/' if app.get("detail", True) else store_url(app)
-    return (f'<li class="card reveal" id="app-{app["slug"]}">'
-            f'<a class="card-shot" href="{href}" tabindex="-1" aria-hidden="true">'
-            f'<img lang="en" src="{sh["en"]}" alt="" loading="lazy" decoding="async"><img lang="ko" src="{sh["ko"]}" alt="" loading="lazy" decoding="async"></a>'
-            f'<div class="card-body"><p class="card-meta">{" · ".join(meta)}</p>'
-            f'<h3>{T(app["name"])}</h3><p class="card-why">{T(app["why"])}</p>{get_links(app, "")}</div></li>')
+    status = f'<span class="state">{T(*STATUS_WORD[s])}</span>' if s in STATUS_WORD else ""
+    return (f'<li class="card reveal" id="app-{app["slug"]}"><a href="{href}">'
+            f'<span class="card-shot">{phone_pair(sh["en"], sh["ko"], {"en": "", "ko": ""}, "mini")}</span>'
+            f'<span class="card-body"><span class="card-name">{T(app["name"])}{status}</span>'
+            f'<span class="card-why">{T(app["why"])}</span>'
+            f'<span class="card-more">{T("Learn more", "자세히 보기")}</span></span></a></li>')
 
 
 def home(apps):
@@ -211,21 +185,13 @@ def home(apps):
     others = [a for a in apps if a is not featured]
     grid = ""
     if others:
-        title = T("More apps", "다른 앱") if len(others) > 1 else T("Also by dudulabs", "dudulabs의 다른 앱")
-        grid = (f'<section class="more-apps"><div class="more-in">\n<h2 class="reveal">{title}</h2>\n'
-                f'<ul class="cards n{min(len(others), 3)}">\n' + "\n".join(card(a) for a in others) + '\n</ul>\n</div></section>\n')
-    maker = f"""<section class="maker">
-<div class="maker-in reveal">
-<h2>{T("Made by one person.", "한 사람이 만들어요.")}</h2>
-<p class="lead">{T("I plan, build and test every app myself, on my own phone first, and keep updating the ones people use.", "기획도 개발도 테스트도 혼자, 제 폰에서 먼저 써 보고, 쓰는 분이 있는 앱은 계속 고쳐 나가요.")}</p>
-<p class="ask">{T("Something annoying in one of the apps? Tell me. I read every email.", "쓰다가 불편한 점이 있으면 알려 주세요. 메일은 전부 읽어요.")}</p>
-<div class="links left"><a class="pill" href="mailto:{EMAIL}">{T("Email me", "메일 보내기")}</a></div>
-</div>
-</section>
-"""
+        grid = (f'<section class="shelf"><div class="shelf-in">\n<h2>{T("More apps", "다른 앱")}</h2>\n'
+                f'<ul class="cards">\n' + "\n".join(card(a) for a in others) + '\n</ul>\n</div></section>\n')
+    maker = (f'<section class="maker"><p>{T("Something annoying in one of the apps? Tell me, I read every email.", "쓰다가 불편한 점이 있으면 알려 주세요. 메일은 전부 읽어요.")} '
+             f'<a href="mailto:{EMAIL}">{EMAIL}</a></p></section>\n')
     names = ", ".join(a["name"]["en"] for a in apps)
     return (head("dudulabs", f"iPhone apps by one indie developer: {names}.", "", '\n<link rel="stylesheet" href="assets/home.css">')
-            + '<body class="home">\n' + nav("") + "<main>\n" + hero_numbers(apps)
+            + '<body class="home">\n' + nav("") + "<main>\n" + hero(apps)
             + '<div id="apps">\n' + featured_section(featured) + grid + "</div>\n" + maker
             + "</main>\n" + foot("") + '<script src="assets/home.js" defer></script>\n</body>\n</html>\n')
 
@@ -240,16 +206,22 @@ def img_pair(img, prefix="../assets"):
 
 
 def detail_hero(app):
-    icon = f'<img class="icon" src="../{app["icon"]}" alt="{attr(app["name"]["en"])} icon">' if app.get("icon") else ""
     hs = app["hero_shot"]
-    return (f'<section class="tile {app.get("tone", "parch")} has-shots">{icon}'
-            f'<h1>{T(app["name"])}</h1><p class="tag">{T(app["tagline"])}</p>'
-            f'<div class="links"><a class="pill" href="mailto:{EMAIL}?subject={attr(app["name"]["en"]).replace(" ", "%20")}%20support">{T("Contact support", "문의하기")}</a>'
-            f'<a class="more" href="privacy.html">{T("Privacy", "개인정보처리방침")}</a></div>'
-            f'<div class="note">{get_links(app, "../", more=False)}</div>'
-            f'<div class="shots-wrap"><div class="shots">'
-            f'<img lang="en" src="../assets/features/{hs["name"]}-en.webp" width="560" height="1216" alt="{attr(hs["alt"]["en"])}" loading="lazy">'
-            f'<img lang="ko" src="../assets/features/{hs["name"]}-ko.webp" width="560" height="1216" alt="{attr(hs["alt"]["ko"])}" loading="lazy">'
+    s = app.get("status", "live")
+    links = ""
+    if s == "live":
+        links += f'<a class="store" href="{store_url(app)}">{T("Download on the App Store", "App Store에서 받기")}</a>'
+    elif s == "beta" and app.get("testflight_url"):
+        links += f'<a class="store" href="{attr(app["testflight_url"])}">{T("Join the TestFlight beta", "TestFlight 베타 참여")}</a>'
+    links += f'<a class="more" href="#support">{T("Support", "문의하기")}</a>'
+    if s == "soon":
+        links += f'<span class="soon">{T("Coming soon", "출시 예정")}</span>'
+    return (f'<section class="dhero"><div class="wrap">'
+            f'<div class="copy"><h1>{T(app["name"])}</h1><p class="why">{T(app["why"])}</p>'
+            f'<p class="tag">{T(app["tagline"])}</p><div class="links">{links}</div></div>'
+            f'<div class="pic">'
+            f'<img lang="en" src="../assets/features/{hs["name"]}-en.webp" width="560" height="1216" alt="{attr(hs["alt"]["en"])}">'
+            f'<img lang="ko" src="../assets/features/{hs["name"]}-ko.webp" width="560" height="1216" alt="{attr(hs["alt"]["ko"])}">'
             f'</div></div></section>\n')
 
 
@@ -261,30 +233,72 @@ def band(b, idx, flip=False):
     return f'<section class="{cls}" id="{b["id"]}"><div class="wrap">{copy}{pic}</div></section>\n'
 
 
-def faq(items, idx):
-    det = "".join(f'<details><summary>{T(f["q"])}</summary><p>{T(f["a"])}</p></details>' for f in items)
-    return (f'<section class="band noimg small{" parch" if idx % 2 else ""}" id="faq"><div class="wrap"><h2>{T("Questions", "자주 묻는 질문")}</h2>'
-            f'<div style="margin-top:18px">{det}</div></div></section>\n')
+def section(idx, sid, title, body):
+    return (f'<section class="band noimg small{" parch" if idx % 2 else ""}" id="{sid}"><div class="wrap">'
+            f'<h2>{title}</h2><div class="fold">{body}</div></div></section>\n')
+
+
+def more_features(bands):
+    """Bands after the core ones: one line each (title + lead), the items open on tap. No screenshots."""
+    out = ""
+    for b in bands:
+        items = "".join(f'<li><b>{T(i["title"])}</b> {T(i["text"])}</li>' for i in b["items"])
+        out += (f'<details id="{b["id"]}"><summary><span>{T(b["title"])}<small>{T(b["lead"])}</small></span></summary>'
+                f'<ul class="items">{items}</ul></details>')
+    return out
+
+
+def releases_fold(app):
+    rs = app.get("releases", [])
+    if not rs:
+        return ""
+    last = rs[0]
+    rows = "".join(
+        f'<li><span class="v">{esc(r["version"])}</span><span class="t">{T(r["en"], r["ko"])}</span><time>{fmt_date(r["date"])}</time></li>'
+        for r in rs)
+    return (f'<details class="rel"><summary><span>{T("Version history", "업데이트 기록")}'
+            f'<small>{T("Latest", "최신")} {esc(last["version"])} · {fmt_date(last["date"])}</small></span></summary>'
+            f'<ol>{rows}</ol></details>')
+
+
+def faq_list(items):
+    q = lambda f: f'<details><summary>{T(f["q"])}</summary><p>{T(f["a"])}</p></details>'
+    out = "".join(q(f) for f in items[:FAQ_OPEN])
+    rest = items[FAQ_OPEN:]
+    if rest:
+        n = len(rest)
+        out += (f'<details class="more-q"><summary>{T(f"{n} more questions", f"질문 {n}개 더 보기")}</summary>'
+                + "".join(q(f) for f in rest) + '</details>')
+    return out
 
 
 def support(idx, app):
     subj = app["name"]["en"].replace(" ", "%20") + "%20support"
-    return (f'<section class="band noimg small{" parch" if idx % 2 else ""}" id="support"><div class="wrap"><h2>{T("Support", "지원")}</h2>'
-            f'<p style="color:var(--muted);margin-top:18px">{T("Something not working? Email us with your iPhone model and iOS version.", "문제가 있으면 아이폰 모델과 iOS 버전을 같이 적어 메일 주세요.")}</p>'
-            f'<p style="margin-top:12px"><a href="mailto:{EMAIL}?subject={subj}">{EMAIL}</a></p></div></section>\n')
+    return (f'<section class="band noimg small support{" parch" if idx % 2 else ""}" id="support"><div class="wrap"><h2>{T("Support", "문의")}</h2>'
+            f'<p>{T("Something not working? Email me with your iPhone model and iOS version.", "문제가 있으면 아이폰 모델과 iOS 버전을 같이 적어 메일 주세요.")}</p>'
+            f'<p class="links left"><a href="mailto:{EMAIL}?subject={subj}">{EMAIL}</a>'
+            f'<a class="more" href="privacy.html">{T("Privacy Policy", "개인정보처리방침")}</a></p></div></section>\n')
 
 
 def detail(app):
     page = json.loads((DATA / "apps" / app["slug"] / "page.json").read_text(encoding="utf-8"))
-    out = head(f'{app["name"]["en"]} — dudulabs', app["tagline"]["en"], "../") + "<body>\n" + nav("../") + "<main>\n" + detail_hero(app)
-    n_img = 0
+    out = head(f'{app["name"]["en"]} — dudulabs', app["tagline"]["en"], "../") + '<body class="detail">\n' + nav("../") + "<main>\n" + detail_hero(app)
     bands = page.get("bands", [])
-    for i, b in enumerate(bands):
-        out += band(b, i, flip=bool(b.get("img")) and n_img % 2 == 1)
+    core, rest = bands[:CORE_BANDS], bands[CORE_BANDS:]
+    n_img = 0
+    idx = 0  # hero is parchment, so the first band (even index) is canvas
+    for b in core:
+        out += band(b, idx, flip=bool(b.get("img")) and n_img % 2 == 1)
         n_img += 1 if b.get("img") else 0
+        idx += 1
+    folds = more_features(rest) + releases_fold(app)
+    if folds:
+        out += section(idx, "more", T("More features", "기능 더 보기") if rest else T("Updates", "업데이트"), folds)
+        idx += 1
     if page.get("faq"):
-        out += faq(page["faq"], len(bands))
-    out += support(len(bands) + (1 if page.get("faq") else 0), app)
+        out += section(idx, "faq", T("Questions", "자주 묻는 질문"), faq_list(page["faq"]))
+        idx += 1
+    out += support(idx, app)
     return out + "</main>\n" + foot("../") + "</body>\n</html>\n"
 
 
